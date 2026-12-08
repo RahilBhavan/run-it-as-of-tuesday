@@ -22,7 +22,7 @@
       <h1>Run it as of<br> Tuesday.</h1>
       <div class="intro">
         <p>A driving evaluation changed between Tuesday and Friday. Replay the original and see which changes moved the score.</p>
-        <span>Synthetic driving evaluation · November 2026</span>
+        <span>Synthetic evaluation · Example dates, Nov 2026</span>
       </div>
     </div>
     <noscript><p>Enable JavaScript to use the score replay.</p></noscript>
@@ -76,7 +76,7 @@
           <p id="record-outcome"></p>
           <dl id="record-versions"></dl>
           <details>
-            <summary>Run and metric fingerprints</summary>
+            <summary>Replay inputs and fingerprints</summary>
             <dl id="fingerprints"></dl>
           </details>
         </aside>
@@ -85,8 +85,8 @@
     <section id="method" class="method" aria-labelledby="method-heading">
       <h2 id="method-heading">What the replay proves</h2>
       <div>
-        <p>The published run pins its scenario membership, labels, predictions and scoring definition with SHA-256 fingerprints. The replay verifies each referenced object before scoring. The Friday run pins its own inputs.</p>
-        <p>Accuracy gives each record equal weight. Balanced accuracy averages the intervention and no-intervention recall rates. When late clips are scored with the historical model, the exercise uses saved fictional scores for those clips.</p>
+        <p>Each run pins its scenario membership, labels, predictions and scoring definition. The engine checks the SHA-256 fingerprint of each referenced object before scoring. The example dates are declared metadata and do not establish when objects were available.</p>
+        <p>Accuracy gives each record equal weight. Balanced accuracy averages the intervention and no-intervention recall rates. A separate fingerprint identifies the two runs, the replay order and the fictional historical-model predictions used to score any late clips.</p>
         <p>The seven fixture sets are synthetic. They test replay and attribution mechanics. They provide no evidence about real driving performance.</p>
       </div>
     </section>
