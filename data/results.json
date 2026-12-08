@@ -1,0 +1,272 @@
+{
+  "fixtureKey": "sha256:6ff412917156f3659d0ffefeba1250e1f03ea023f30257a8e1225799b775c8a3",
+  "fixtureCount": 7,
+  "comparisons": [
+    {
+      "fixture": "orchard",
+      "order": "evidence",
+      "stages": 5,
+      "original": {
+        "n": 5,
+        "d": 8
+      },
+      "revised": {
+        "n": 11,
+        "d": 12
+      },
+      "net": {
+        "n": 7,
+        "d": 24
+      },
+      "reused": 25,
+      "scored": 46
+    },
+    {
+      "fixture": "orchard",
+      "order": "scoring",
+      "stages": 5,
+      "original": {
+        "n": 5,
+        "d": 8
+      },
+      "revised": {
+        "n": 11,
+        "d": 12
+      },
+      "net": {
+        "n": 7,
+        "d": 24
+      },
+      "reused": 23,
+      "scored": 42
+    },
+    {
+      "fixture": "harbor",
+      "order": "evidence",
+      "stages": 5,
+      "original": {
+        "n": 3,
+        "d": 4
+      },
+      "revised": {
+        "n": 3,
+        "d": 4
+      },
+      "net": {
+        "n": 0,
+        "d": 1
+      },
+      "reused": 15,
+      "scored": 23
+    },
+    {
+      "fixture": "harbor",
+      "order": "scoring",
+      "stages": 5,
+      "original": {
+        "n": 3,
+        "d": 4
+      },
+      "revised": {
+        "n": 3,
+        "d": 4
+      },
+      "net": {
+        "n": 0,
+        "d": 1
+      },
+      "reused": 13,
+      "scored": 21
+    },
+    {
+      "fixture": "ridge",
+      "order": "evidence",
+      "stages": 5,
+      "original": {
+        "n": 1,
+        "d": 2
+      },
+      "revised": {
+        "n": 1,
+        "d": 1
+      },
+      "net": {
+        "n": 1,
+        "d": 2
+      },
+      "reused": 10,
+      "scored": 20
+    },
+    {
+      "fixture": "ridge",
+      "order": "scoring",
+      "stages": 5,
+      "original": {
+        "n": 1,
+        "d": 2
+      },
+      "revised": {
+        "n": 1,
+        "d": 1
+      },
+      "net": {
+        "n": 1,
+        "d": 2
+      },
+      "reused": 10,
+      "scored": 20
+    },
+    {
+      "fixture": "mall",
+      "order": "evidence",
+      "stages": 5,
+      "original": {
+        "n": 3,
+        "d": 5
+      },
+      "revised": {
+        "n": 3,
+        "d": 4
+      },
+      "net": {
+        "n": 3,
+        "d": 20
+      },
+      "reused": 20,
+      "scored": 25
+    },
+    {
+      "fixture": "mall",
+      "order": "scoring",
+      "stages": 5,
+      "original": {
+        "n": 3,
+        "d": 5
+      },
+      "revised": {
+        "n": 3,
+        "d": 4
+      },
+      "net": {
+        "n": 3,
+        "d": 20
+      },
+      "reused": 20,
+      "scored": 25
+    },
+    {
+      "fixture": "depot",
+      "order": "evidence",
+      "stages": 5,
+      "original": {
+        "n": 4,
+        "d": 5
+      },
+      "revised": {
+        "n": 3,
+        "d": 4
+      },
+      "net": {
+        "n": -1,
+        "d": 20
+      },
+      "reused": 15,
+      "scored": 25
+    },
+    {
+      "fixture": "depot",
+      "order": "scoring",
+      "stages": 5,
+      "original": {
+        "n": 4,
+        "d": 5
+      },
+      "revised": {
+        "n": 3,
+        "d": 4
+      },
+      "net": {
+        "n": -1,
+        "d": 20
+      },
+      "reused": 15,
+      "scored": 25
+    },
+    {
+      "fixture": "avenue",
+      "order": "evidence",
+      "stages": 5,
+      "original": {
+        "n": 1,
+        "d": 1
+      },
+      "revised": {
+        "n": 5,
+        "d": 6
+      },
+      "net": {
+        "n": -1,
+        "d": 6
+      },
+      "reused": 14,
+      "scored": 21
+    },
+    {
+      "fixture": "avenue",
+      "order": "scoring",
+      "stages": 5,
+      "original": {
+        "n": 1,
+        "d": 1
+      },
+      "revised": {
+        "n": 5,
+        "d": 6
+      },
+      "net": {
+        "n": -1,
+        "d": 6
+      },
+      "reused": 12,
+      "scored": 17
+    },
+    {
+      "fixture": "station",
+      "order": "evidence",
+      "stages": 5,
+      "original": {
+        "n": 1,
+        "d": 1
+      },
+      "revised": {
+        "n": 1,
+        "d": 1
+      },
+      "net": {
+        "n": 0,
+        "d": 1
+      },
+      "reused": 12,
+      "scored": 20
+    },
+    {
+      "fixture": "station",
+      "order": "scoring",
+      "stages": 5,
+      "original": {
+        "n": 1,
+        "d": 1
+      },
+      "revised": {
+        "n": 1,
+        "d": 1
+      },
+      "net": {
+        "n": 0,
+        "d": 1
+      },
+      "reused": 12,
+      "scored": 20
+    }
+  ]
+}

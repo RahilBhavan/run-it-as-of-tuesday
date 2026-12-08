@@ -1,0 +1,13 @@
+{
+  "name": "run-it-as-of-tuesday",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node src/cli.mjs build",
+    "test": "node --test",
+    "benchmark": "node src/cli.mjs benchmark",
+    "serve": "python3 -m http.server 8022 --bind 127.0.0.1 --directory site"
+  }
+}

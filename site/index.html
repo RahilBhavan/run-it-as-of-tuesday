@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Re-run a pinned evaluation and trace how corrections, late records, scoring rules and predictions changed its published score.">
+  <meta name="theme-color" content="#f4f5ef">
+  <title>Run It As Of Tuesday</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <!-- Design owner: Proofline / Rahil Bhavan 1.0.0 -->
+  <a class="skip" href="#investigate">Skip to the score replay</a>
+  <header class="top shell">
+    <div class="wordmark" aria-hidden="true">rb.</div>
+    <div class="author">Rahil Bhavan <span> / Evaluation infrastructure</span></div>
+    <a href="#method">Method ↓</a>
+  </header>
+  <main class="shell">
+    <div class="hero">
+      <h1>Run it as of<br> Tuesday.</h1>
+      <div class="intro">
+        <p>A driving evaluation changed between Tuesday and Friday. Replay the original and see which changes moved the score.</p>
+        <span>Synthetic driving evaluation · November 2026</span>
+      </div>
+    </div>
+    <noscript><p>Enable JavaScript to use the score replay.</p></noscript>
+    <p id="message" role="status">Loading the frozen evaluation…</p>
+    <section id="investigate" tabindex="-1" aria-labelledby="bridge-heading" hidden>
+      <div class="section-top">
+        <div>
+          <h2 id="bridge-heading">Where the score moved</h2>
+          <p id="scenario-description"></p>
+        </div>
+        <label>Scenario set<select id="fixture"></select></label>
+      </div>
+      <div class="comparison">
+        <div class="endpoint">
+          <span class="endpoint-label">Published run</span>
+          <strong id="original-score"></strong>
+          <span id="original-meta" class="endpoint-meta"></span>
+        </div>
+        <div class="endpoint endpoint-revised">
+          <span class="endpoint-label">Revised run</span>
+          <div class="result-values"><strong id="latest-score"></strong><span id="net-change"></span></div>
+          <span id="latest-meta" class="endpoint-meta"></span>
+        </div>
+      </div>
+      <div class="options">
+        <p>Apply one change at a time. Reorder the steps to see how the attribution moves.</p>
+        <label>Replay order
+          <select id="order">
+            <option value="evidence">Evidence first</option>
+            <option value="scoring">Scoring first</option>
+          </select>
+        </label>
+      </div>
+      <div class="scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
+      <div id="stage-list" class="stage-list" role="group" aria-label="Inspect a replay step"></div>
+      <p class="note">Each bar starts at zero. Changes are percentage points rounded for display. The order can change which step gets credit.</p>
+    </section>
+    <section id="evidence" aria-labelledby="evidence-heading" hidden>
+      <div class="section-top">
+        <div><h2 id="evidence-heading">Inspect the evidence</h2><p id="evidence-summary" aria-live="polite"></p></div>
+        <label>Show<select id="row-filter"><option value="all">All records</option><option value="changed">Changed at this step</option><option value="incorrect">Incorrect classifications</option></select></label>
+      </div>
+      <div class="evidence-grid">
+        <table>
+          <caption class="sr-only">Current step’s scenario classifications</caption>
+          <thead><tr><th scope="col">Scenario</th><th scope="col">Label</th><th scope="col">Model</th><th scope="col">Result</th></tr></thead>
+          <tbody id="records"></tbody>
+        </table>
+        <aside class="inspector" aria-label="Record evidence">
+          <h3 id="record-title"></h3>
+          <p id="record-outcome"></p>
+          <dl id="record-versions"></dl>
+          <details>
+            <summary>Run and metric fingerprints</summary>
+            <dl id="fingerprints"></dl>
+          </details>
+        </aside>
+      </div>
+    </section>
+    <section id="method" class="method" aria-labelledby="method-heading">
+      <h2 id="method-heading">What the replay proves</h2>
+      <div>
+        <p>The published run pins its scenario membership, labels, predictions and scoring definition with SHA-256 fingerprints. The replay verifies each referenced object before scoring. The Friday run pins its own inputs.</p>
+        <p>Accuracy gives each record equal weight. Balanced accuracy averages the intervention and no-intervention recall rates. When late clips are scored with the historical model, the exercise uses saved fictional scores for those clips.</p>
+        <p>The seven fixture sets are synthetic. They test replay and attribution mechanics. They provide no evidence about real driving performance.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="shell foot"><span>Rahil Bhavan</span><a href="report.json" download>Download replay data ↓</a></footer>
+</body>
+</html>

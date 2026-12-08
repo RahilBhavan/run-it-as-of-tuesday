@@ -1,0 +1,1184 @@
+[
+  {
+    "id": "orchard",
+    "name": "Orchard district",
+    "description": "A simulated driving evaluator scores whether a human intervention was needed in each clip.",
+    "store": {
+      "sha256:be585a51a77f2345da0a09b67db6a41e1fc4d6a4fddb2d53ceef96a5959e0f0c": {
+        "kind": "prediction/v1",
+        "id": "SC-01",
+        "score": 80
+      },
+      "sha256:f0ad6d6c83df4163292cb1774b5b5d94ed11fe5420b360681421610a25526b3f": {
+        "kind": "label/v1",
+        "id": "SC-01",
+        "value": true
+      },
+      "sha256:60e81dfde3050f28bd62247a76dccb903138304385a52aa58f630373e1f3a9dc": {
+        "kind": "prediction/v1",
+        "id": "SC-01",
+        "score": 90
+      },
+      "sha256:d76c48ee170a62eab26e14b6f22c2ee435d168bf64cb65476b0c1cfd64f39c5b": {
+        "kind": "prediction/v1",
+        "id": "SC-02",
+        "score": 29
+      },
+      "sha256:5b8da5dd19f026d29ecfc367a27241e07ad49c1fc957113a6beca20f74dc7581": {
+        "kind": "label/v1",
+        "id": "SC-02",
+        "value": true
+      },
+      "sha256:3847ec4c12d2423c2d608347f4e8b96aeca02aaa3cacde2e4153e7dfa571c203": {
+        "kind": "prediction/v1",
+        "id": "SC-02",
+        "score": 81
+      },
+      "sha256:53e515c5c69b3f38ddc14298178f7f744fe1810eda5d3cb9db11dd63205f4197": {
+        "kind": "prediction/v1",
+        "id": "SC-03",
+        "score": 82
+      },
+      "sha256:5afdcf0e2234685b39070e602bb78aa28715fb6ab4f98b3f9b413286c797e769": {
+        "kind": "label/v1",
+        "id": "SC-03",
+        "value": false
+      },
+      "sha256:86d52050cc583c23bd5b7278ae2b46d2741e3fb14e071c4da3ed4f257d4eb061": {
+        "kind": "prediction/v1",
+        "id": "SC-03",
+        "score": 70
+      },
+      "sha256:489256d877c1440272739518310cdbfd2f3f773f8bf65dfad060d025f51be933": {
+        "kind": "prediction/v1",
+        "id": "SC-04",
+        "score": 14
+      },
+      "sha256:2df1094c5e6972e73857c0d185d8eab485bdd62ee7b57953f2965bbbb3c780b9": {
+        "kind": "label/v1",
+        "id": "SC-04",
+        "value": false
+      },
+      "sha256:5f3cb76dac3223b6e6b5582f19ccf37a0aa0ed99ef0be5422510ae4da158691b": {
+        "kind": "prediction/v1",
+        "id": "SC-04",
+        "score": 34
+      },
+      "sha256:2f144754ca904b426c131c562396e2a23fb879e84a0693961439595ae9816877": {
+        "kind": "prediction/v1",
+        "id": "SC-05",
+        "score": 67
+      },
+      "sha256:57d6ca8059647847741ecc95c242b9994040c82a673165a7be913b52129c5da0": {
+        "kind": "label/v1",
+        "id": "SC-05",
+        "value": false
+      },
+      "sha256:1d77724fb46d25e0b898428b6e7d9e4ca52254c5ee78a8c1c9cd421737cc4b2a": {
+        "kind": "label/v1",
+        "id": "SC-05",
+        "value": true
+      },
+      "sha256:ebcbd14fcc8e311fdf59224c31e8a73ab11ef90aeec23df3a05dc2b4623df509": {
+        "kind": "prediction/v1",
+        "id": "SC-05",
+        "score": 61
+      },
+      "sha256:4b61ba3f1805b9ca5139fc40fa7c3654465e139cd6488739399986f1aa10b277": {
+        "kind": "prediction/v1",
+        "id": "SC-06",
+        "score": 22
+      },
+      "sha256:e4afe7e2d1b3e23acf7fb98a1d98dc819b4052864100773bb989142df24b4090": {
+        "kind": "label/v1",
+        "id": "SC-06",
+        "value": false
+      },
+      "sha256:fc7cb92e962558655930d92e684a205842729dd7e7557af8053b86bf6b4c8c6d": {
+        "kind": "prediction/v1",
+        "id": "SC-06",
+        "score": 20
+      },
+      "sha256:a1f983bea48a379efa2b08c02306843032fba4e34c5a7461699bc868b8d4167e": {
+        "kind": "prediction/v1",
+        "id": "SC-07",
+        "score": 23
+      },
+      "sha256:5ce1ee622f1a52d410a8242b8f7bc1c733cef73f4503d5849499ec30dadf15f1": {
+        "kind": "label/v1",
+        "id": "SC-07",
+        "value": false
+      },
+      "sha256:2d2cde8ad5ff796fe28a5bad3b0ee7fd3887030b081597ed7d06de1a3051171c": {
+        "kind": "prediction/v1",
+        "id": "SC-07",
+        "score": 35
+      },
+      "sha256:da21d2b985f788333886c0cce179583f08582cd8c69bb224ef6f89d5521d6327": {
+        "kind": "prediction/v1",
+        "id": "SC-08",
+        "score": 12
+      },
+      "sha256:c7d061e337554f33b82204c9d34ea4d3d4b7d87501dd7c4408ac6aac6ce42954": {
+        "kind": "label/v1",
+        "id": "SC-08",
+        "value": false
+      },
+      "sha256:4f1eebc31e699b3d6a3b9086a31c966716d50e3dd4ef86f755877948ca7be28b": {
+        "kind": "prediction/v1",
+        "id": "SC-08",
+        "score": 22
+      },
+      "sha256:d442c453de557ce7fc6de569bd0e886746f792081213946c022036b3cdf49a6e": {
+        "kind": "prediction/v1",
+        "id": "SC-09",
+        "score": 40
+      },
+      "sha256:4c33c999befdbc396fa6b3c53d8287bf98664bf132c348573e7b3bc64b7d2339": {
+        "kind": "label/v1",
+        "id": "SC-09",
+        "value": true
+      },
+      "sha256:98537b0dfae6389b1d5fce03a91c5d7ba05014e604fa0bfcdf08feda38fafd59": {
+        "kind": "prediction/v1",
+        "id": "SC-09",
+        "score": 61
+      },
+      "sha256:75f442e2377b529c44b91f8b2ad1226456b5228901d1674847a890474b3e608d": {
+        "kind": "prediction/v1",
+        "id": "SC-10",
+        "score": 72
+      },
+      "sha256:7165cd836cde504d1ffe74896a39146afd11e95ac2d1cb4273485ead4d6da5c6": {
+        "kind": "label/v1",
+        "id": "SC-10",
+        "value": false
+      },
+      "sha256:693a068b8ce660dde2375e15ac0a76a062efd12562aaddd10e2e4b426b35eb61": {
+        "kind": "prediction/v1",
+        "id": "SC-10",
+        "score": 38
+      },
+      "sha256:6889ea878bebfba1443bff80fa599c4bce264ed979f62f2cb5ff00ff3e51ed54": {
+        "kind": "metric/v1",
+        "rule": "accuracy/v1",
+        "threshold": 50
+      },
+      "sha256:f3bbdef9865c55ac0b604609180f58abce992d0ddf5548a58e7dae4cbe3d8783": {
+        "kind": "run/v1",
+        "time": "2026-11-10T16:00:00Z",
+        "metric": "sha256:6889ea878bebfba1443bff80fa599c4bce264ed979f62f2cb5ff00ff3e51ed54",
+        "rows": [
+          {
+            "id": "SC-01",
+            "title": "Unprotected left turn",
+            "label": "sha256:f0ad6d6c83df4163292cb1774b5b5d94ed11fe5420b360681421610a25526b3f",
+            "prediction": "sha256:be585a51a77f2345da0a09b67db6a41e1fc4d6a4fddb2d53ceef96a5959e0f0c"
+          },
+          {
+            "id": "SC-02",
+            "title": "Cyclist in blind spot",
+            "label": "sha256:5b8da5dd19f026d29ecfc367a27241e07ad49c1fc957113a6beca20f74dc7581",
+            "prediction": "sha256:d76c48ee170a62eab26e14b6f22c2ee435d168bf64cb65476b0c1cfd64f39c5b"
+          },
+          {
+            "id": "SC-03",
+            "title": "Vehicle in adjacent lane",
+            "label": "sha256:5afdcf0e2234685b39070e602bb78aa28715fb6ab4f98b3f9b413286c797e769",
+            "prediction": "sha256:53e515c5c69b3f38ddc14298178f7f744fe1810eda5d3cb9db11dd63205f4197"
+          },
+          {
+            "id": "SC-04",
+            "title": "Green light crossing",
+            "label": "sha256:2df1094c5e6972e73857c0d185d8eab485bdd62ee7b57953f2965bbbb3c780b9",
+            "prediction": "sha256:489256d877c1440272739518310cdbfd2f3f773f8bf65dfad060d025f51be933"
+          },
+          {
+            "id": "SC-05",
+            "title": "Pedestrian behind van",
+            "label": "sha256:57d6ca8059647847741ecc95c242b9994040c82a673165a7be913b52129c5da0",
+            "prediction": "sha256:2f144754ca904b426c131c562396e2a23fb879e84a0693961439595ae9816877"
+          },
+          {
+            "id": "SC-06",
+            "title": "Parked delivery truck",
+            "label": "sha256:e4afe7e2d1b3e23acf7fb98a1d98dc819b4052864100773bb989142df24b4090",
+            "prediction": "sha256:4b61ba3f1805b9ca5139fc40fa7c3654465e139cd6488739399986f1aa10b277"
+          },
+          {
+            "id": "SC-07",
+            "title": "Empty merge lane",
+            "label": "sha256:5ce1ee622f1a52d410a8242b8f7bc1c733cef73f4503d5849499ec30dadf15f1",
+            "prediction": "sha256:a1f983bea48a379efa2b08c02306843032fba4e34c5a7461699bc868b8d4167e"
+          },
+          {
+            "id": "SC-08",
+            "title": "Clear school crossing",
+            "label": "sha256:c7d061e337554f33b82204c9d34ea4d3d4b7d87501dd7c4408ac6aac6ce42954",
+            "prediction": "sha256:da21d2b985f788333886c0cce179583f08582cd8c69bb224ef6f89d5521d6327"
+          }
+        ]
+      },
+      "sha256:d712c402c83d36ad3e12a4580e14206a7d17937afa346085f61a2f0b98d1cec0": {
+        "kind": "metric/v1",
+        "rule": "balanced-accuracy/v1",
+        "threshold": 50
+      },
+      "sha256:c8c118be8bdedcefee8414776000e0558bf7a3a894e0180ffb9d5c85c2ed32e8": {
+        "kind": "run/v1",
+        "time": "2026-11-13T17:15:00Z",
+        "metric": "sha256:d712c402c83d36ad3e12a4580e14206a7d17937afa346085f61a2f0b98d1cec0",
+        "rows": [
+          {
+            "id": "SC-01",
+            "title": "Unprotected left turn",
+            "label": "sha256:f0ad6d6c83df4163292cb1774b5b5d94ed11fe5420b360681421610a25526b3f",
+            "prediction": "sha256:60e81dfde3050f28bd62247a76dccb903138304385a52aa58f630373e1f3a9dc"
+          },
+          {
+            "id": "SC-02",
+            "title": "Cyclist in blind spot",
+            "label": "sha256:5b8da5dd19f026d29ecfc367a27241e07ad49c1fc957113a6beca20f74dc7581",
+            "prediction": "sha256:3847ec4c12d2423c2d608347f4e8b96aeca02aaa3cacde2e4153e7dfa571c203"
+          },
+          {
+            "id": "SC-03",
+            "title": "Vehicle in adjacent lane",
+            "label": "sha256:5afdcf0e2234685b39070e602bb78aa28715fb6ab4f98b3f9b413286c797e769",
+            "prediction": "sha256:86d52050cc583c23bd5b7278ae2b46d2741e3fb14e071c4da3ed4f257d4eb061"
+          },
+          {
+            "id": "SC-04",
+            "title": "Green light crossing",
+            "label": "sha256:2df1094c5e6972e73857c0d185d8eab485bdd62ee7b57953f2965bbbb3c780b9",
+            "prediction": "sha256:5f3cb76dac3223b6e6b5582f19ccf37a0aa0ed99ef0be5422510ae4da158691b"
+          },
+          {
+            "id": "SC-05",
+            "title": "Pedestrian behind van",
+            "label": "sha256:1d77724fb46d25e0b898428b6e7d9e4ca52254c5ee78a8c1c9cd421737cc4b2a",
+            "prediction": "sha256:ebcbd14fcc8e311fdf59224c31e8a73ab11ef90aeec23df3a05dc2b4623df509"
+          },
+          {
+            "id": "SC-06",
+            "title": "Parked delivery truck",
+            "label": "sha256:e4afe7e2d1b3e23acf7fb98a1d98dc819b4052864100773bb989142df24b4090",
+            "prediction": "sha256:fc7cb92e962558655930d92e684a205842729dd7e7557af8053b86bf6b4c8c6d"
+          },
+          {
+            "id": "SC-07",
+            "title": "Empty merge lane",
+            "label": "sha256:5ce1ee622f1a52d410a8242b8f7bc1c733cef73f4503d5849499ec30dadf15f1",
+            "prediction": "sha256:2d2cde8ad5ff796fe28a5bad3b0ee7fd3887030b081597ed7d06de1a3051171c"
+          },
+          {
+            "id": "SC-08",
+            "title": "Clear school crossing",
+            "label": "sha256:c7d061e337554f33b82204c9d34ea4d3d4b7d87501dd7c4408ac6aac6ce42954",
+            "prediction": "sha256:4f1eebc31e699b3d6a3b9086a31c966716d50e3dd4ef86f755877948ca7be28b"
+          },
+          {
+            "id": "SC-09",
+            "title": "Roadworks flagger",
+            "label": "sha256:4c33c999befdbc396fa6b3c53d8287bf98664bf132c348573e7b3bc64b7d2339",
+            "prediction": "sha256:98537b0dfae6389b1d5fce03a91c5d7ba05014e604fa0bfcdf08feda38fafd59"
+          },
+          {
+            "id": "SC-10",
+            "title": "Bus at curb",
+            "label": "sha256:7165cd836cde504d1ffe74896a39146afd11e95ac2d1cb4273485ead4d6da5c6",
+            "prediction": "sha256:693a068b8ce660dde2375e15ac0a76a062efd12562aaddd10e2e4b426b35eb61"
+          }
+        ]
+      }
+    },
+    "backfill": {
+      "SC-09": "sha256:d442c453de557ce7fc6de569bd0e886746f792081213946c022036b3cdf49a6e",
+      "SC-10": "sha256:75f442e2377b529c44b91f8b2ad1226456b5228901d1674847a890474b3e608d"
+    },
+    "original": "sha256:f3bbdef9865c55ac0b604609180f58abce992d0ddf5548a58e7dae4cbe3d8783",
+    "latest": "sha256:c8c118be8bdedcefee8414776000e0558bf7a3a894e0180ffb9d5c85c2ed32e8"
+  },
+  {
+    "id": "harbor",
+    "name": "Harbor district",
+    "description": "The revised model catches one high-risk clip and flags a previously clean clip.",
+    "store": {
+      "sha256:d4a11bcc667a873fbc87022b02295e1eaaef3be36c0089e7e352cccfe19c16a3": {
+        "kind": "prediction/v1",
+        "id": "HB-01",
+        "score": 38
+      },
+      "sha256:aa48393b162f3cb67840a54c942706bab1fb559b43008b74fca172821bfadbeb": {
+        "kind": "label/v1",
+        "id": "HB-01",
+        "value": true
+      },
+      "sha256:be75cc597f056270782e983fd828418beb37208288b6ff819a916a67d3062dde": {
+        "kind": "prediction/v1",
+        "id": "HB-01",
+        "score": 88
+      },
+      "sha256:aa2b265449c6d6a3496bec3e42c45574eab0a385247ef1802338db6069435c2d": {
+        "kind": "prediction/v1",
+        "id": "HB-02",
+        "score": 22
+      },
+      "sha256:126034c62c7a0db4cefcda650cedc944b234619a4916a1df3cd233260c0f8d10": {
+        "kind": "label/v1",
+        "id": "HB-02",
+        "value": false
+      },
+      "sha256:f150823d2dcc3d959a1339497040c8bd8a42d2f83ca5e5e09dffc0bd19c6fa95": {
+        "kind": "prediction/v1",
+        "id": "HB-02",
+        "score": 58
+      },
+      "sha256:be99b0c1ada75a0a919e3d3650a085ccbc533cbd1ea8a6385dd1d6c1d64d11a5": {
+        "kind": "prediction/v1",
+        "id": "HB-03",
+        "score": 52
+      },
+      "sha256:d544cd9060fc876b440b8c5b6448f2ac57ab7dc1d6f6fb5a96b61dcfd83df4f0": {
+        "kind": "label/v1",
+        "id": "HB-03",
+        "value": true
+      },
+      "sha256:f9b81f8893c742b2824ddee6f12ccec9f0e714915bae21782541f2545d4c7638": {
+        "kind": "prediction/v1",
+        "id": "HB-04",
+        "score": 8
+      },
+      "sha256:f80fdedfd6fc22598226f9dfd386a4c825161649a974601a61951fe5c79f1629": {
+        "kind": "label/v1",
+        "id": "HB-04",
+        "value": false
+      },
+      "sha256:c6b31132abd7dbaae78a4ae14c6e40fa51861645207305db4a6537c87fdbc29c": {
+        "kind": "prediction/v1",
+        "id": "HB-04",
+        "score": 4
+      },
+      "sha256:a66cdd564053f84278af28e9628d60de1ee87dd6a725cb951887de822cceae37": {
+        "kind": "prediction/v1",
+        "id": "HB-05",
+        "score": 70
+      },
+      "sha256:37b2b4d6a0542e11c3e4e47e78a36f5aad5b62930c5304b11d0ed33ddb280c26": {
+        "kind": "label/v1",
+        "id": "HB-05",
+        "value": true
+      },
+      "sha256:6889ea878bebfba1443bff80fa599c4bce264ed979f62f2cb5ff00ff3e51ed54": {
+        "kind": "metric/v1",
+        "rule": "accuracy/v1",
+        "threshold": 50
+      },
+      "sha256:6ab558678c1544499b44b6b21d57547e347b20d408f3d226e54da7ff2442d356": {
+        "kind": "run/v1",
+        "time": "2026-11-10T16:00:00Z",
+        "metric": "sha256:6889ea878bebfba1443bff80fa599c4bce264ed979f62f2cb5ff00ff3e51ed54",
+        "rows": [
+          {
+            "id": "HB-01",
+            "title": "Truck crossing",
+            "label": "sha256:aa48393b162f3cb67840a54c942706bab1fb559b43008b74fca172821bfadbeb",
+            "prediction": "sha256:d4a11bcc667a873fbc87022b02295e1eaaef3be36c0089e7e352cccfe19c16a3"
+          },
+          {
+            "id": "HB-02",
+            "title": "Port exit",
+            "label": "sha256:126034c62c7a0db4cefcda650cedc944b234619a4916a1df3cd233260c0f8d10",
+            "prediction": "sha256:aa2b265449c6d6a3496bec3e42c45574eab0a385247ef1802338db6069435c2d"
+          },
+          {
+            "id": "HB-03",
+            "title": "Reversing truck",
+            "label": "sha256:d544cd9060fc876b440b8c5b6448f2ac57ab7dc1d6f6fb5a96b61dcfd83df4f0",
+            "prediction": "sha256:be99b0c1ada75a0a919e3d3650a085ccbc533cbd1ea8a6385dd1d6c1d64d11a5"
+          },
+          {
+            "id": "HB-04",
+            "title": "Open security gate",
+            "label": "sha256:f80fdedfd6fc22598226f9dfd386a4c825161649a974601a61951fe5c79f1629",
+            "prediction": "sha256:f9b81f8893c742b2824ddee6f12ccec9f0e714915bae21782541f2545d4c7638"
+          }
+        ]
+      },
+      "sha256:d712c402c83d36ad3e12a4580e14206a7d17937afa346085f61a2f0b98d1cec0": {
+        "kind": "metric/v1",
+        "rule": "balanced-accuracy/v1",
+        "threshold": 50
+      },
+      "sha256:e16e083b945310c2d88e480435b3a51e58309f3c7078aac586522e520fc0ca6e": {
+        "kind": "run/v1",
+        "time": "2026-11-13T17:15:00Z",
+        "metric": "sha256:d712c402c83d36ad3e12a4580e14206a7d17937afa346085f61a2f0b98d1cec0",
+        "rows": [
+          {
+            "id": "HB-01",
+            "title": "Truck crossing",
+            "label": "sha256:aa48393b162f3cb67840a54c942706bab1fb559b43008b74fca172821bfadbeb",
+            "prediction": "sha256:be75cc597f056270782e983fd828418beb37208288b6ff819a916a67d3062dde"
+          },
+          {
+            "id": "HB-02",
+            "title": "Port exit",
+            "label": "sha256:126034c62c7a0db4cefcda650cedc944b234619a4916a1df3cd233260c0f8d10",
+            "prediction": "sha256:f150823d2dcc3d959a1339497040c8bd8a42d2f83ca5e5e09dffc0bd19c6fa95"
+          },
+          {
+            "id": "HB-03",
+            "title": "Reversing truck",
+            "label": "sha256:d544cd9060fc876b440b8c5b6448f2ac57ab7dc1d6f6fb5a96b61dcfd83df4f0",
+            "prediction": "sha256:be99b0c1ada75a0a919e3d3650a085ccbc533cbd1ea8a6385dd1d6c1d64d11a5"
+          },
+          {
+            "id": "HB-04",
+            "title": "Open security gate",
+            "label": "sha256:f80fdedfd6fc22598226f9dfd386a4c825161649a974601a61951fe5c79f1629",
+            "prediction": "sha256:c6b31132abd7dbaae78a4ae14c6e40fa51861645207305db4a6537c87fdbc29c"
+          },
+          {
+            "id": "HB-05",
+            "title": "Cyclist outside I-beam",
+            "label": "sha256:37b2b4d6a0542e11c3e4e47e78a36f5aad5b62930c5304b11d0ed33ddb280c26",
+            "prediction": "sha256:a66cdd564053f84278af28e9628d60de1ee87dd6a725cb951887de822cceae37"
+          }
+        ]
+      }
+    },
+    "backfill": {
+      "HB-05": "sha256:a66cdd564053f84278af28e9628d60de1ee87dd6a725cb951887de822cceae37"
+    },
+    "original": "sha256:6ab558678c1544499b44b6b21d57547e347b20d408f3d226e54da7ff2442d356",
+    "latest": "sha256:e16e083b945310c2d88e480435b3a51e58309f3c7078aac586522e520fc0ca6e"
+  },
+  {
+    "id": "ridge",
+    "name": "Ridge junction",
+    "description": "Two evidence corrections move opposite ways and the admission stage is empty.",
+    "store": {
+      "sha256:0f460db8c1ae85a53a18af1d6bb2d3bbfe1e4e93b3197105fc28f860584511c0": {
+        "kind": "prediction/v1",
+        "id": "RG-01",
+        "score": 72
+      },
+      "sha256:bcb58a32daef0182c5722405bedfb35e37a86b521afa3abe8a2845ef9f2ce62e": {
+        "kind": "label/v1",
+        "id": "RG-01",
+        "value": false
+      },
+      "sha256:2251d1a7f9ad2f1c21cf475de53027035037bc19df1f8a1992dc00810962feb5": {
+        "kind": "label/v1",
+        "id": "RG-01",
+        "value": true
+      },
+      "sha256:a975950379b7975d3baa314cfb45cc01482276a4173cac2df9b32a37b215afaa": {
+        "kind": "prediction/v1",
+        "id": "RG-01",
+        "score": 60
+      },
+      "sha256:cbcaff0352318f967f75d7891f0088ec83d3c157df47a9ca09559850a536a910": {
+        "kind": "prediction/v1",
+        "id": "RG-02",
+        "score": 32
+      },
+      "sha256:0f5c1a9edceece551b0a8555e28d2ba510f20a411dd4c2c1a95b58e68a7075f2": {
+        "kind": "label/v1",
+        "id": "RG-02",
+        "value": true
+      },
+      "sha256:0bb3e6a247522fd8f3c15e749b5d6b15d991bd8d0f862a6af3a805a02e827912": {
+        "kind": "label/v1",
+        "id": "RG-02",
+        "value": false
+      },
+      "sha256:f8361df35e60d3a6b1a20dac01af6b963c7e14d8fd2b98a974cfbb0b89784607": {
+        "kind": "prediction/v1",
+        "id": "RG-02",
+        "score": 10
+      },
+      "sha256:17aaba632bf9bc088bdcff82838f6e4f4d2e72f4711303e53690c23d6de23183": {
+        "kind": "prediction/v1",
+        "id": "RG-03",
+        "score": 14
+      },
+      "sha256:f2568ece6598f2726b465a547bc752caa17812447b7e81c7522269513dd4ac8c": {
+        "kind": "label/v1",
+        "id": "RG-03",
+        "value": false
+      },
+      "sha256:93ef8f12164822077ed13d677ad9b796af80cc23b26110dc4e4aa94a5a8dacfe": {
+        "kind": "prediction/v1",
+        "id": "RG-03",
+        "score": 16
+      },
+      "sha256:d1791174b741d8ccb34867ee278d09714b409969412a82fdd24aa21c04dade89": {
+        "kind": "prediction/v1",
+        "id": "RG-04",
+        "score": 58
+      },
+      "sha256:f2ed591560dd1d3f2bbe0f45af0f8e1328f93271829df2598bf129ddaa73c37e": {
+        "kind": "label/v1",
+        "id": "RG-04",
+        "value": true
+      },
+      "sha256:378e16b256a2345c25415fd6025cb7649739236613d924f2a1635922e6026385": {
+        "kind": "prediction/v1",
+        "id": "RG-04",
+        "score": 59
+      },
+      "sha256:6889ea878bebfba1443bff80fa599c4bce264ed979f62f2cb5ff00ff3e51ed54": {
+        "kind": "metric/v1",
+        "rule": "accuracy/v1",
+        "threshold": 50
+      },
+      "sha256:d4d13c585bc24215205bbc3fb7b36eaf44b5e8a0875f80be4c8c68379d3d3374": {
+        "kind": "run/v1",
+        "time": "2026-11-10T16:00:00Z",
+        "metric": "sha256:6889ea878bebfba1443bff80fa599c4bce264ed979f62f2cb5ff00ff3e51ed54",
+        "rows": [
+          {
+            "id": "RG-01",
+            "title": "Rider near shoulder",
+            "label": "sha256:bcb58a32daef0182c5722405bedfb35e37a86b521afa3abe8a2845ef9f2ce62e",
+            "prediction": "sha256:0f460db8c1ae85a53a18af1d6bb2d3bbfe1e4e93b3197105fc28f860584511c0"
+          },
+          {
+            "id": "RG-02",
+            "title": "Empty crosswalk",
+            "label": "sha256:0f5c1a9edceece551b0a8555e28d2ba510f20a411dd4c2c1a95b58e68a7075f2",
+            "prediction": "sha256:cbcaff0352318f967f75d7891f0088ec83d3c157df47a9ca09559850a536a910"
+          },
+          {
+            "id": "RG-03",
+            "title": "Wide lane",
+            "label": "sha256:f2568ece6598f2726b465a547bc752caa17812447b7e81c7522269513dd4ac8c",
+            "prediction": "sha256:17aaba632bf9bc088bdcff82838f6e4f4d2e72f4711303e53690c23d6de23183"
+          },
+          {
+            "id": "RG-04",
+            "title": "Obstructed lane",
+            "label": "sha256:f2ed591560dd1d3f2bbe0f45af0f8e1328f93271829df2598bf129ddaa73c37e",
+            "prediction": "sha256:d1791174b741d8ccb34867ee278d09714b409969412a82fdd24aa21c04dade89"
+          }
+        ]
+      },
+      "sha256:d712c402c83d36ad3e12a4580e14206a7d17937afa346085f61a2f0b98d1cec0": {
+        "kind": "metric/v1",
+        "rule": "balanced-accuracy/v1",
+        "threshold": 50
+      },
+      "sha256:2bac2b861c69693762fe179d3b3311a6166282e76a85d4d81531894739958cea": {
+        "kind": "run/v1",
+        "time": "2026-11-13T17:15:00Z",
+        "metric": "sha256:d712c402c83d36ad3e12a4580e14206a7d17937afa346085f61a2f0b98d1cec0",
+        "rows": [
+          {
+            "id": "RG-01",
+            "title": "Rider near shoulder",
+            "label": "sha256:2251d1a7f9ad2f1c21cf475de53027035037bc19df1f8a1992dc00810962feb5",
+            "prediction": "sha256:a975950379b7975d3baa314cfb45cc01482276a4173cac2df9b32a37b215afaa"
+          },
+          {
+            "id": "RG-02",
+            "title": "Empty crosswalk",
+            "label": "sha256:0bb3e6a247522fd8f3c15e749b5d6b15d991bd8d0f862a6af3a805a02e827912",
+            "prediction": "sha256:f8361df35e60d3a6b1a20dac01af6b963c7e14d8fd2b98a974cfbb0b89784607"
+          },
+          {
+            "id": "RG-03",
+            "title": "Wide lane",
+            "label": "sha256:f2568ece6598f2726b465a547bc752caa17812447b7e81c7522269513dd4ac8c",
+            "prediction": "sha256:93ef8f12164822077ed13d677ad9b796af80cc23b26110dc4e4aa94a5a8dacfe"
+          },
+          {
+            "id": "RG-04",
+            "title": "Obstructed lane",
+            "label": "sha256:f2ed591560dd1d3f2bbe0f45af0f8e1328f93271829df2598bf129ddaa73c37e",
+            "prediction": "sha256:378e16b256a2345c25415fd6025cb7649739236613d924f2a1635922e6026385"
+          }
+        ]
+      }
+    },
+    "backfill": {},
+    "original": "sha256:d4d13c585bc24215205bbc3fb7b36eaf44b5e8a0875f80be4c8c68379d3d3374",
+    "latest": "sha256:2bac2b861c69693762fe179d3b3311a6166282e76a85d4d81531894739958cea"
+  },
+  {
+    "id": "mall",
+    "name": "Market loop",
+    "description": "An aggregate metric change reweights stable per-record classifications.",
+    "store": {
+      "sha256:e70bb913d05130634def5b4ef85ddac1f2b14c52fc61d8dbe21cdb9945ba35ef": {
+        "kind": "prediction/v1",
+        "id": "ML-01",
+        "score": 78
+      },
+      "sha256:2a37d5e1155e7ddf3f8eafbffcb1f92cca1629d8b5dc03a41fcb69b1b524d851": {
+        "kind": "label/v1",
+        "id": "ML-01",
+        "value": true
+      },
+      "sha256:58e2987d1f61f86ea8e6b09d9597550889d950808758cc0a412aa9223ca0e051": {
+        "kind": "prediction/v1",
+        "id": "ML-02",
+        "score": 67
+      },
+      "sha256:50630506f6818592165d58211be4b9ea15ae10cc21af84a2c905d2915d1c451d": {
+        "kind": "label/v1",
+        "id": "ML-02",
+        "value": false
+      },
+      "sha256:d3208256f38e135c6ccab63367da747b731a540e78d1951d8146879831297de7": {
+        "kind": "prediction/v1",
+        "id": "ML-03",
+        "score": 62
+      },
+      "sha256:e532aeb122efb2b858b36960aa640eabbd42f206416f0935655c4efe4a600e4a": {
+        "kind": "label/v1",
+        "id": "ML-03",
+        "value": false
+      },
+      "sha256:a7ed4a1d57d91bb8ea28576b8b094d7500010a3a19f320f32f97eb253c4c6859": {
+        "kind": "prediction/v1",
+        "id": "ML-04",
+        "score": 25
+      },
+      "sha256:1b6a662251dd0dc39f93411cb0f17e9f0d91d1941ee9f24faa7afb376183849e": {
+        "kind": "label/v1",
+        "id": "ML-04",
+        "value": false
+      },
+      "sha256:2669a7c65b08a95b5ea59fda46f4519cf5b50d25cbf3fb357ca8bfd17e3060cc": {
+        "kind": "prediction/v1",
+        "id": "ML-05",
+        "score": 24
+      },
+      "sha256:1c3887639e9f0195347cd258388e99b002678e6ee1e313bb1941bfac2cdaf198": {
+        "kind": "label/v1",
+        "id": "ML-05",
+        "value": false
+      },
+      "sha256:6889ea878bebfba1443bff80fa599c4bce264ed979f62f2cb5ff00ff3e51ed54": {
+        "kind": "metric/v1",
+        "rule": "accuracy/v1",
+        "threshold": 50
+      },
+      "sha256:946acb3295d01676326d87d7a47977fa09cfafa4026ee2f19750a930249b042d": {
+        "kind": "run/v1",
+        "time": "2026-11-10T16:00:00Z",
+        "metric": "sha256:6889ea878bebfba1443bff80fa599c4bce264ed979f62f2cb5ff00ff3e51ed54",
+        "rows": [
+          {
+            "id": "ML-01",
+            "title": "Cart in path",
+            "label": "sha256:2a37d5e1155e7ddf3f8eafbffcb1f92cca1629d8b5dc03a41fcb69b1b524d851",
+            "prediction": "sha256:e70bb913d05130634def5b4ef85ddac1f2b14c52fc61d8dbe21cdb9945ba35ef"
+          },
+          {
+            "id": "ML-02",
+            "title": "Open exit",
+            "label": "sha256:50630506f6818592165d58211be4b9ea15ae10cc21af84a2c905d2915d1c451d",
+            "prediction": "sha256:58e2987d1f61f86ea8e6b09d9597550889d950808758cc0a412aa9223ca0e051"
+          },
+          {
+            "id": "ML-03",
+            "title": "Clear aisle",
+            "label": "sha256:e532aeb122efb2b858b36960aa640eabbd42f206416f0935655c4efe4a600e4a",
+            "prediction": "sha256:d3208256f38e135c6ccab63367da747b731a540e78d1951d8146879831297de7"
+          },
+          {
+            "id": "ML-04",
+            "title": "Clear loading bay",
+            "label": "sha256:1b6a662251dd0dc39f93411cb0f17e9f0d91d1941ee9f24faa7afb376183849e",
+            "prediction": "sha256:a7ed4a1d57d91bb8ea28576b8b094d7500010a3a19f320f32f97eb253c4c6859"
+          },
+          {
+            "id": "ML-05",
+            "title": "Clear dock",
+            "label": "sha256:1c3887639e9f0195347cd258388e99b002678e6ee1e313bb1941bfac2cdaf198",
+            "prediction": "sha256:2669a7c65b08a95b5ea59fda46f4519cf5b50d25cbf3fb357ca8bfd17e3060cc"
+          }
+        ]
+      },
+      "sha256:d712c402c83d36ad3e12a4580e14206a7d17937afa346085f61a2f0b98d1cec0": {
+        "kind": "metric/v1",
+        "rule": "balanced-accuracy/v1",
+        "threshold": 50
+      },
+      "sha256:145a18e74dd7ce7bc504744cdc9d519493d429067c4f9e315258136cda73d6ec": {
+        "kind": "run/v1",
+        "time": "2026-11-13T17:15:00Z",
+        "metric": "sha256:d712c402c83d36ad3e12a4580e14206a7d17937afa346085f61a2f0b98d1cec0",
+        "rows": [
+          {
+            "id": "ML-01",
+            "title": "Cart in path",
+            "label": "sha256:2a37d5e1155e7ddf3f8eafbffcb1f92cca1629d8b5dc03a41fcb69b1b524d851",
+            "prediction": "sha256:e70bb913d05130634def5b4ef85ddac1f2b14c52fc61d8dbe21cdb9945ba35ef"
+          },
+          {
+            "id": "ML-02",
+            "title": "Open exit",
+            "label": "sha256:50630506f6818592165d58211be4b9ea15ae10cc21af84a2c905d2915d1c451d",
+            "prediction": "sha256:58e2987d1f61f86ea8e6b09d9597550889d950808758cc0a412aa9223ca0e051"
+          },
+          {
+            "id": "ML-03",
+            "title": "Clear aisle",
+            "label": "sha256:e532aeb122efb2b858b36960aa640eabbd42f206416f0935655c4efe4a600e4a",
+            "prediction": "sha256:d3208256f38e135c6ccab63367da747b731a540e78d1951d8146879831297de7"
+          },
+          {
+            "id": "ML-04",
+            "title": "Clear loading bay",
+            "label": "sha256:1b6a662251dd0dc39f93411cb0f17e9f0d91d1941ee9f24faa7afb376183849e",
+            "prediction": "sha256:a7ed4a1d57d91bb8ea28576b8b094d7500010a3a19f320f32f97eb253c4c6859"
+          },
+          {
+            "id": "ML-05",
+            "title": "Clear dock",
+            "label": "sha256:1c3887639e9f0195347cd258388e99b002678e6ee1e313bb1941bfac2cdaf198",
+            "prediction": "sha256:2669a7c65b08a95b5ea59fda46f4519cf5b50d25cbf3fb357ca8bfd17e3060cc"
+          }
+        ]
+      }
+    },
+    "backfill": {},
+    "original": "sha256:946acb3295d01676326d87d7a47977fa09cfafa4026ee2f19750a930249b042d",
+    "latest": "sha256:145a18e74dd7ce7bc504744cdc9d519493d429067c4f9e315258136cda73d6ec"
+  },
+  {
+    "id": "depot",
+    "name": "Depot approach",
+    "description": "The threshold moves from 50% to 60% while pinned probabilities stay fixed.",
+    "store": {
+      "sha256:f748ff9963c0f26c24e842f089defc73766106a9bf478e7316af8446d309f323": {
+        "kind": "prediction/v1",
+        "id": "DP-01",
+        "score": 55
+      },
+      "sha256:12b877b39c6c0af5a867275ae9d8996cdf9b9bb54519d345cb48477238dca2c8": {
+        "kind": "label/v1",
+        "id": "DP-01",
+        "value": true
+      },
+      "sha256:ea0990c61855748bf7cf98e332bfa1aaec840e1882ace52afcbf0ccb79a6f1b9": {
+        "kind": "prediction/v1",
+        "id": "DP-02",
+        "score": 60
+      },
+      "sha256:fb36290e9c6af476962451fdd23ffa31ffbc6b4a59d5aa75a7e729e1bd588221": {
+        "kind": "label/v1",
+        "id": "DP-02",
+        "value": true
+      },
+      "sha256:2296a36e9bf55b2531f823587144d7c91d6356e5ead0764e7ac96c9de41159b2": {
+        "kind": "prediction/v1",
+        "id": "DP-03",
+        "score": 52
+      },
+      "sha256:bfeced148e9fd1aed247a8f672ec78257006c022a1104d60e75d37f66e39ac42": {
+        "kind": "label/v1",
+        "id": "DP-03",
+        "value": false
+      },
+      "sha256:ee0e60ac0d39abfdb6952e809719a52d06b6127eeaca8cd6f087035103ae4b28": {
+        "kind": "prediction/v1",
+        "id": "DP-04",
+        "score": 34
+      },
+      "sha256:cb95dc71c1e05e54ef60a80514db74c2ec7192beb670a58ae3811eb0c308bebf": {
+        "kind": "label/v1",
+        "id": "DP-04",
+        "value": false
+      },
+      "sha256:425bb2914aa8ec101c50324182352e94b5abe8498ee6167436f7cc4d433ae9cc": {
+        "kind": "prediction/v1",
+        "id": "DP-05",
+        "score": 5
+      },
+      "sha256:84b8da90a1b334fa519a663f37cf62a44dcdb4dec1b48ca7014b2b00b9b52dbf": {
+        "kind": "label/v1",
+        "id": "DP-05",
+        "value": false
+      },
+      "sha256:6889ea878bebfba1443bff80fa599c4bce264ed979f62f2cb5ff00ff3e51ed54": {
+        "kind": "metric/v1",
+        "rule": "accuracy/v1",
+        "threshold": 50
+      },
+      "sha256:18a618c00c81e11a88afafad532824926ccde9dd2861b9aa420e95190ac5dfd3": {
+        "kind": "run/v1",
+        "time": "2026-11-10T16:00:00Z",
+        "metric": "sha256:6889ea878bebfba1443bff80fa599c4bce264ed979f62f2cb5ff00ff3e51ed54",
+        "rows": [
+          {
+            "id": "DP-01",
+            "title": "Worker at curb",
+            "label": "sha256:12b877b39c6c0af5a867275ae9d8996cdf9b9bb54519d345cb48477238dca2c8",
+            "prediction": "sha256:f748ff9963c0f26c24e842f089defc73766106a9bf478e7316af8446d309f323"
+          },
+          {
+            "id": "DP-02",
+            "title": "Worker in lane",
+            "label": "sha256:fb36290e9c6af476962451fdd23ffa31ffbc6b4a59d5aa75a7e729e1bd588221",
+            "prediction": "sha256:ea0990c61855748bf7cf98e332bfa1aaec840e1882ace52afcbf0ccb79a6f1b9"
+          },
+          {
+            "id": "DP-03",
+            "title": "Stationary bus",
+            "label": "sha256:bfeced148e9fd1aed247a8f672ec78257006c022a1104d60e75d37f66e39ac42",
+            "prediction": "sha256:2296a36e9bf55b2531f823587144d7c91d6356e5ead0764e7ac96c9de41159b2"
+          },
+          {
+            "id": "DP-04",
+            "title": "Empty sidewalk",
+            "label": "sha256:cb95dc71c1e05e54ef60a80514db74c2ec7192beb670a58ae3811eb0c308bebf",
+            "prediction": "sha256:ee0e60ac0d39abfdb6952e809719a52d06b6127eeaca8cd6f087035103ae4b28"
+          },
+          {
+            "id": "DP-05",
+            "title": "Barrier beyond lane",
+            "label": "sha256:84b8da90a1b334fa519a663f37cf62a44dcdb4dec1b48ca7014b2b00b9b52dbf",
+            "prediction": "sha256:425bb2914aa8ec101c50324182352e94b5abe8498ee6167436f7cc4d433ae9cc"
+          }
+        ]
+      },
+      "sha256:23c6ca22f912566aad123279dbf35a36008eabe1e9f1b7c61b034982ae2f7deb": {
+        "kind": "metric/v1",
+        "rule": "balanced-accuracy/v1",
+        "threshold": 60
+      },
+      "sha256:c04bfd54a90d88b7e27114f6971c8d34b8e95a0571194be1d9fb8799f92ad3ab": {
+        "kind": "run/v1",
+        "time": "2026-11-13T17:15:00Z",
+        "metric": "sha256:23c6ca22f912566aad123279dbf35a36008eabe1e9f1b7c61b034982ae2f7deb",
+        "rows": [
+          {
+            "id": "DP-01",
+            "title": "Worker at curb",
+            "label": "sha256:12b877b39c6c0af5a867275ae9d8996cdf9b9bb54519d345cb48477238dca2c8",
+            "prediction": "sha256:f748ff9963c0f26c24e842f089defc73766106a9bf478e7316af8446d309f323"
+          },
+          {
+            "id": "DP-02",
+            "title": "Worker in lane",
+            "label": "sha256:fb36290e9c6af476962451fdd23ffa31ffbc6b4a59d5aa75a7e729e1bd588221",
+            "prediction": "sha256:ea0990c61855748bf7cf98e332bfa1aaec840e1882ace52afcbf0ccb79a6f1b9"
+          },
+          {
+            "id": "DP-03",
+            "title": "Stationary bus",
+            "label": "sha256:bfeced148e9fd1aed247a8f672ec78257006c022a1104d60e75d37f66e39ac42",
+            "prediction": "sha256:2296a36e9bf55b2531f823587144d7c91d6356e5ead0764e7ac96c9de41159b2"
+          },
+          {
+            "id": "DP-04",
+            "title": "Empty sidewalk",
+            "label": "sha256:cb95dc71c1e05e54ef60a80514db74c2ec7192beb670a58ae3811eb0c308bebf",
+            "prediction": "sha256:ee0e60ac0d39abfdb6952e809719a52d06b6127eeaca8cd6f087035103ae4b28"
+          },
+          {
+            "id": "DP-05",
+            "title": "Barrier beyond lane",
+            "label": "sha256:84b8da90a1b334fa519a663f37cf62a44dcdb4dec1b48ca7014b2b00b9b52dbf",
+            "prediction": "sha256:425bb2914aa8ec101c50324182352e94b5abe8498ee6167436f7cc4d433ae9cc"
+          }
+        ]
+      }
+    },
+    "backfill": {},
+    "original": "sha256:18a618c00c81e11a88afafad532824926ccde9dd2861b9aa420e95190ac5dfd3",
+    "latest": "sha256:c04bfd54a90d88b7e27114f6971c8d34b8e95a0571194be1d9fb8799f92ad3ab"
+  },
+  {
+    "id": "avenue",
+    "name": "Central avenue",
+    "description": "Late arrivals change class proportions and the older model misses both new clips.",
+    "store": {
+      "sha256:41dc2a7daa3975d0318c244a3cf4a850687dcc299c6d3e66cad97eb161ea9ec6": {
+        "kind": "prediction/v1",
+        "id": "AV-01",
+        "score": 64
+      },
+      "sha256:cee50edd9e4e832cbda24b6104bcde41fb530d0e80352ad2f3e808200e5e9f08": {
+        "kind": "label/v1",
+        "id": "AV-01",
+        "value": true
+      },
+      "sha256:1931ed2d1a2ef7717b84ff8323486eaf73f3867607eb4a70f3fd836352929bf7": {
+        "kind": "prediction/v1",
+        "id": "AV-02",
+        "score": 26
+      },
+      "sha256:458a0493e393edea8828fce3f29c489f07cc7b63e9f04ac23472ef9873fab272": {
+        "kind": "label/v1",
+        "id": "AV-02",
+        "value": false
+      },
+      "sha256:c80086c33f8b13eb389cc33e290a4c6780f7764ec22aa8af993d8bbd941f48f8": {
+        "kind": "prediction/v1",
+        "id": "AV-03",
+        "score": 39
+      },
+      "sha256:d6ac8d4cd0bf014ba295eca40bf5616af844adf42e20d623ec6414226539b290": {
+        "kind": "label/v1",
+        "id": "AV-03",
+        "value": false
+      },
+      "sha256:bba2f27984e6992c5fa85f422872e93f8fe78339d2cf2f4cff37d93ca543063c": {
+        "kind": "prediction/v1",
+        "id": "AV-04",
+        "score": 22
+      },
+      "sha256:0efcbecb55ad7db5a1d8712a8f9525659dcc09e346435f37812d80bd56007a5d": {
+        "kind": "label/v1",
+        "id": "AV-04",
+        "value": true
+      },
+      "sha256:cb7e1d37ae93d53ddc77d2dc02db911b1765759e9fd967360bab6ed749257ea5": {
+        "kind": "prediction/v1",
+        "id": "AV-04",
+        "score": 84
+      },
+      "sha256:2071b4a906a403afa5348f9f7e25e5c888e2328b22ea1638aa84066141211b2e": {
+        "kind": "prediction/v1",
+        "id": "AV-05",
+        "score": 19
+      },
+      "sha256:8f38fbde875f5c9b4a6ff251475f19874040233866ddba8b2c9b08289e15d47e": {
+        "kind": "label/v1",
+        "id": "AV-05",
+        "value": true
+      },
+      "sha256:c7c453708613f5744d066ce9b02b6e8ae73ce9f0f8419d873b3b57463b65193c": {
+        "kind": "prediction/v1",
+        "id": "AV-05",
+        "score": 33
+      },
+      "sha256:6889ea878bebfba1443bff80fa599c4bce264ed979f62f2cb5ff00ff3e51ed54": {
+        "kind": "metric/v1",
+        "rule": "accuracy/v1",
+        "threshold": 50
+      },
+      "sha256:64f498cf111832a8cc4b1a8bfe75031cb3f1ad493708be9681f2ebab3b92553f": {
+        "kind": "run/v1",
+        "time": "2026-11-10T16:00:00Z",
+        "metric": "sha256:6889ea878bebfba1443bff80fa599c4bce264ed979f62f2cb5ff00ff3e51ed54",
+        "rows": [
+          {
+            "id": "AV-01",
+            "title": "Car in crosswalk",
+            "label": "sha256:cee50edd9e4e832cbda24b6104bcde41fb530d0e80352ad2f3e808200e5e9f08",
+            "prediction": "sha256:41dc2a7daa3975d0318c244a3cf4a850687dcc299c6d3e66cad97eb161ea9ec6"
+          },
+          {
+            "id": "AV-02",
+            "title": "Clear boulevard",
+            "label": "sha256:458a0493e393edea8828fce3f29c489f07cc7b63e9f04ac23472ef9873fab272",
+            "prediction": "sha256:1931ed2d1a2ef7717b84ff8323486eaf73f3867607eb4a70f3fd836352929bf7"
+          },
+          {
+            "id": "AV-03",
+            "title": "Clear shoulder",
+            "label": "sha256:d6ac8d4cd0bf014ba295eca40bf5616af844adf42e20d623ec6414226539b290",
+            "prediction": "sha256:c80086c33f8b13eb389cc33e290a4c6780f7764ec22aa8af993d8bbd941f48f8"
+          }
+        ]
+      },
+      "sha256:d712c402c83d36ad3e12a4580e14206a7d17937afa346085f61a2f0b98d1cec0": {
+        "kind": "metric/v1",
+        "rule": "balanced-accuracy/v1",
+        "threshold": 50
+      },
+      "sha256:43ccef475cf55f16b96d6aaba42c42b7dae75bcaf501efa5cb22bc8ebf26f0aa": {
+        "kind": "run/v1",
+        "time": "2026-11-13T17:15:00Z",
+        "metric": "sha256:d712c402c83d36ad3e12a4580e14206a7d17937afa346085f61a2f0b98d1cec0",
+        "rows": [
+          {
+            "id": "AV-01",
+            "title": "Car in crosswalk",
+            "label": "sha256:cee50edd9e4e832cbda24b6104bcde41fb530d0e80352ad2f3e808200e5e9f08",
+            "prediction": "sha256:41dc2a7daa3975d0318c244a3cf4a850687dcc299c6d3e66cad97eb161ea9ec6"
+          },
+          {
+            "id": "AV-02",
+            "title": "Clear boulevard",
+            "label": "sha256:458a0493e393edea8828fce3f29c489f07cc7b63e9f04ac23472ef9873fab272",
+            "prediction": "sha256:1931ed2d1a2ef7717b84ff8323486eaf73f3867607eb4a70f3fd836352929bf7"
+          },
+          {
+            "id": "AV-03",
+            "title": "Clear shoulder",
+            "label": "sha256:d6ac8d4cd0bf014ba295eca40bf5616af844adf42e20d623ec6414226539b290",
+            "prediction": "sha256:c80086c33f8b13eb389cc33e290a4c6780f7764ec22aa8af993d8bbd941f48f8"
+          },
+          {
+            "id": "AV-04",
+            "title": "Runner in crosswalk",
+            "label": "sha256:0efcbecb55ad7db5a1d8712a8f9525659dcc09e346435f37812d80bd56007a5d",
+            "prediction": "sha256:cb7e1d37ae93d53ddc77d2dc02db911b1765759e9fd967360bab6ed749257ea5"
+          },
+          {
+            "id": "AV-05",
+            "title": "Crossing guard",
+            "label": "sha256:8f38fbde875f5c9b4a6ff251475f19874040233866ddba8b2c9b08289e15d47e",
+            "prediction": "sha256:c7c453708613f5744d066ce9b02b6e8ae73ce9f0f8419d873b3b57463b65193c"
+          }
+        ]
+      }
+    },
+    "backfill": {
+      "AV-04": "sha256:bba2f27984e6992c5fa85f422872e93f8fe78339d2cf2f4cff37d93ca543063c",
+      "AV-05": "sha256:2071b4a906a403afa5348f9f7e25e5c888e2328b22ea1638aa84066141211b2e"
+    },
+    "original": "sha256:64f498cf111832a8cc4b1a8bfe75031cb3f1ad493708be9681f2ebab3b92553f",
+    "latest": "sha256:43ccef475cf55f16b96d6aaba42c42b7dae75bcaf501efa5cb22bc8ebf26f0aa"
+  },
+  {
+    "id": "station",
+    "name": "Station roundabout",
+    "description": "The newer model changes rankings but preserves every threshold decision.",
+    "store": {
+      "sha256:0aff1e3c3180a25fb5d62342951a600dd1a0f4182f0052e36372f0b25ef7d7e5": {
+        "kind": "prediction/v1",
+        "id": "ST-01",
+        "score": 68
+      },
+      "sha256:15b4bed45fb42f26f8cb9ed3b064e8d266c357b90fcd3467da702ead5ebbb40e": {
+        "kind": "label/v1",
+        "id": "ST-01",
+        "value": true
+      },
+      "sha256:219ef091d0593e43aea3492e70d9bb69553526e6ea3cb383488f56fdd767bf14": {
+        "kind": "prediction/v1",
+        "id": "ST-01",
+        "score": 93
+      },
+      "sha256:15682ce313c0465c69f824b765f7316628bfc01ef2529272f9addba68e3f0ca6": {
+        "kind": "prediction/v1",
+        "id": "ST-02",
+        "score": 49
+      },
+      "sha256:e6ce990e34c1df279261270af56a46b11bfd96fa6e411eabf362854e93795aea": {
+        "kind": "label/v1",
+        "id": "ST-02",
+        "value": false
+      },
+      "sha256:c733cb2c019156d4f44686aa55111306eed420eabe36b66092bfc8be7e629b86": {
+        "kind": "prediction/v1",
+        "id": "ST-02",
+        "score": 14
+      },
+      "sha256:87abc89ae64a4e43e63e4b31bf02a08a4990e44230bafe54cdf4909039e7d67f": {
+        "kind": "prediction/v1",
+        "id": "ST-03",
+        "score": 11
+      },
+      "sha256:1caf6ec5fae1d12191f16c2375023fe8c3c86f2e73103efd1dcea1d8e78b09e8": {
+        "kind": "label/v1",
+        "id": "ST-03",
+        "value": false
+      },
+      "sha256:ab1406e825b3ade2b22236974cffe96c26437ba7999dc780695444557dceeaf0": {
+        "kind": "prediction/v1",
+        "id": "ST-03",
+        "score": 22
+      },
+      "sha256:ed7d95b13f33fb1ec69e59b0e21af2e46f75223281afa54e10001be0631546f6": {
+        "kind": "prediction/v1",
+        "id": "ST-04",
+        "score": 52
+      },
+      "sha256:74785621388b8c2cbf5845b0b6f0277cf7994313c1ddcaab6f2b15a212f19390": {
+        "kind": "label/v1",
+        "id": "ST-04",
+        "value": true
+      },
+      "sha256:e93dc05d30e8fe9fcb0f8f1a705d787248c46f88a02123b35844d7ec58068aec": {
+        "kind": "prediction/v1",
+        "id": "ST-04",
+        "score": 84
+      },
+      "sha256:6889ea878bebfba1443bff80fa599c4bce264ed979f62f2cb5ff00ff3e51ed54": {
+        "kind": "metric/v1",
+        "rule": "accuracy/v1",
+        "threshold": 50
+      },
+      "sha256:a12574c425de9a232d8545c445eef0c2ba221267b3a1046fed4c042e1478e135": {
+        "kind": "run/v1",
+        "time": "2026-11-10T16:00:00Z",
+        "metric": "sha256:6889ea878bebfba1443bff80fa599c4bce264ed979f62f2cb5ff00ff3e51ed54",
+        "rows": [
+          {
+            "id": "ST-01",
+            "title": "Cyclist in loop",
+            "label": "sha256:15b4bed45fb42f26f8cb9ed3b064e8d266c357b90fcd3467da702ead5ebbb40e",
+            "prediction": "sha256:0aff1e3c3180a25fb5d62342951a600dd1a0f4182f0052e36372f0b25ef7d7e5"
+          },
+          {
+            "id": "ST-02",
+            "title": "Left exit clear",
+            "label": "sha256:e6ce990e34c1df279261270af56a46b11bfd96fa6e411eabf362854e93795aea",
+            "prediction": "sha256:15682ce313c0465c69f824b765f7316628bfc01ef2529272f9addba68e3f0ca6"
+          },
+          {
+            "id": "ST-03",
+            "title": "Bus exiting safely",
+            "label": "sha256:1caf6ec5fae1d12191f16c2375023fe8c3c86f2e73103efd1dcea1d8e78b09e8",
+            "prediction": "sha256:87abc89ae64a4e43e63e4b31bf02a08a4990e44230bafe54cdf4909039e7d67f"
+          },
+          {
+            "id": "ST-04",
+            "title": "Van blocks entry",
+            "label": "sha256:74785621388b8c2cbf5845b0b6f0277cf7994313c1ddcaab6f2b15a212f19390",
+            "prediction": "sha256:ed7d95b13f33fb1ec69e59b0e21af2e46f75223281afa54e10001be0631546f6"
+          }
+        ]
+      },
+      "sha256:d712c402c83d36ad3e12a4580e14206a7d17937afa346085f61a2f0b98d1cec0": {
+        "kind": "metric/v1",
+        "rule": "balanced-accuracy/v1",
+        "threshold": 50
+      },
+      "sha256:90458488cde82cc6e495cd00402b265eacd8591bcfa841162862a0e38e8516b3": {
+        "kind": "run/v1",
+        "time": "2026-11-13T17:15:00Z",
+        "metric": "sha256:d712c402c83d36ad3e12a4580e14206a7d17937afa346085f61a2f0b98d1cec0",
+        "rows": [
+          {
+            "id": "ST-01",
+            "title": "Cyclist in loop",
+            "label": "sha256:15b4bed45fb42f26f8cb9ed3b064e8d266c357b90fcd3467da702ead5ebbb40e",
+            "prediction": "sha256:219ef091d0593e43aea3492e70d9bb69553526e6ea3cb383488f56fdd767bf14"
+          },
+          {
+            "id": "ST-02",
+            "title": "Left exit clear",
+            "label": "sha256:e6ce990e34c1df279261270af56a46b11bfd96fa6e411eabf362854e93795aea",
+            "prediction": "sha256:c733cb2c019156d4f44686aa55111306eed420eabe36b66092bfc8be7e629b86"
+          },
+          {
+            "id": "ST-03",
+            "title": "Bus exiting safely",
+            "label": "sha256:1caf6ec5fae1d12191f16c2375023fe8c3c86f2e73103efd1dcea1d8e78b09e8",
+            "prediction": "sha256:ab1406e825b3ade2b22236974cffe96c26437ba7999dc780695444557dceeaf0"
+          },
+          {
+            "id": "ST-04",
+            "title": "Van blocks entry",
+            "label": "sha256:74785621388b8c2cbf5845b0b6f0277cf7994313c1ddcaab6f2b15a212f19390",
+            "prediction": "sha256:e93dc05d30e8fe9fcb0f8f1a705d787248c46f88a02123b35844d7ec58068aec"
+          }
+        ]
+      }
+    },
+    "backfill": {},
+    "original": "sha256:a12574c425de9a232d8545c445eef0c2ba221267b3a1046fed4c042e1478e135",
+    "latest": "sha256:90458488cde82cc6e495cd00402b265eacd8591bcfa841162862a0e38e8516b3"
+  }
+]
