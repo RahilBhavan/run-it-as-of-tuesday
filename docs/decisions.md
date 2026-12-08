@@ -30,3 +30,7 @@ Every substantive product, evidence, computation, interface, and delivery choice
 
 | D24 | Fingerprint bridge inputs separately from endpoint inputs. | Evidence-first can use historical-model predictions for late clips that have no reference in either endpoint manifest. Pin the endpoints, order, steps, bridge schema version, and only those extra references actually used. Substituting a referenced backfill changed the fingerprint and the intermediate score while both endpoint references and scores stayed fixed. |
 | D25 | Treat replay dates as declared metadata. | Content verification establishes which objects were replayed. The synthetic fixture does not record or independently establish object availability at the declared times. The UI and methods make the scope explicit. |
+
+## GitHub delivery
+
+This is a public repository under RahilBhavan so the project can be reviewed and run as a standalone portfolio case. The implementation and review used separate AI agent passes. GitHub Pages serves the gh-pages branch, generated from site/ with git subtree split. The source branch retains the benchmark, tests, and records. The Pages check compares the published HTML, CSS, browser entry point, and frozen JSON against the exact reviewed source over HTTPS.

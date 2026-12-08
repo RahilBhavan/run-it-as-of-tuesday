@@ -1,5 +1,7 @@
 # Run It As Of Tuesday: replay a published evaluation from its pinned inputs
 
+
+**Live:** https://rahilbhavan.github.io/run-it-as-of-tuesday/
 ![The synthetic Orchard evaluation goes from 62.5% accuracy on Tuesday to 91.67% balanced accuracy on Friday. The evidence-first replay shows the separate steps for label corrections, late records, the metric change, and revised predictions.](docs/replay-desktop.png)
 
 An evaluator publishes a score, then receives corrections and a new scoring rule. This tool reconstructs the original run from the objects listed in its pinned manifest and explains the revised score one change at a time. The browser demo shows the labels, predictions, and fingerprints behind each step. A separate bridge fingerprint identifies attribution inputs, including historical-model predictions used for late records.
