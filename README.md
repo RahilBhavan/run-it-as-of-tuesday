@@ -2,7 +2,7 @@
 
 ![The synthetic Orchard evaluation goes from 62.5% accuracy on Tuesday to 91.67% balanced accuracy on Friday. The evidence-first replay shows the separate steps for label corrections, late records, the metric change, and revised predictions.](docs/replay-desktop.png)
 
-An evaluator publishes a score, then receives corrections and a new scoring rule. This tool reconstructs the original run with the objects it had at the time and explains the revised score one change at a time. The browser demo shows the labels, predictions, and fingerprints behind each step.
+An evaluator publishes a score, then receives corrections and a new scoring rule. This tool reconstructs the original run from the objects listed in its pinned manifest and explains the revised score one change at a time. The browser demo shows the labels, predictions, and fingerprints behind each step. A separate bridge fingerprint identifies attribution inputs, including historical-model predictions used for late records.
 
 ## What it does
 
@@ -16,7 +16,7 @@ The Node evaluator verifies the SHA-256 fingerprints of the run manifest, scorin
 
 ## Run it
 
-Requires Node.js 22 or newer and Python 3 for the static browser server. Testing and generated-artifact verification ran on Node.js 24.22.0. The test suite passed 18 tests.
+Requires Node.js 22 or newer and Python 3 for the static browser server. Testing and generated-artifact verification ran on Node.js 24.22.0. The test suite passed 19 tests.
 
 ```sh
 npm test
@@ -42,13 +42,13 @@ Open [localhost:8022](http://localhost:8022). Compare the two orders, choose a r
 - [Benchmark and replay method](docs/method.md)
 - [Decision log](docs/decisions.md)
 - [Exact visual and browser verification](docs/verification.md)
-- [Phone screenshot](docs/replay-phone.png)
+- [Phone screenshot](docs/replay-phone.png) and [open provenance panel](docs/replay-provenance.png)
 
 ## Scope and limits
 
 - All scenario records, dates, and model probabilities in the dataset are authored examples for this project. No driving logs or video clips were used.
 - The score change compares published results with different scoring definitions and memberships. The bridge decomposes that difference under a stated order. It does not estimate causal effects or real model quality.
-- SHA-256 detects changes relative to a trusted manifest reference. It provides no external proof that a timestamp or label is true.
+- SHA-256 detects changes relative to a trusted reference. Run dates are declared metadata. The project does not verify when any individual object arrived or became available.
 - The comparison supports additive membership changes and binary classification. It uses saved historical-model probabilities for late clips in the evidence-first path.
 
 ## License

@@ -89,11 +89,23 @@ try {
     const objectId = await page.locator('#record-versions code').first().innerText();
     assert.match(objectId, /^sha256:[a-f0-9]{64}$/);
     await page.locator('summary').click();
-    assert.equal(await page.locator('#fingerprints code').count(), 3);
+    const fingerprints = page.locator('#fingerprints');
+    assert.equal(await fingerprints.locator('code').count(), 6);
+    assert.match(await fingerprints.innerText(), /Replay bridge v1\s+sha256:[a-f0-9]{64}/);
+    assert.match(await fingerprints.innerText(), /Historical-model prediction · SC-09/);
+    const evidenceBridge = await fingerprints.locator('code').nth(3).innerText();
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width);
+    if (width === 390 && process.env.REPLAY_SCREENSHOTS) {
+      await page.locator('.inspector').screenshot({
+        path: process.env.REPLAY_SCREENSHOTS + '/replay-provenance-390.png',
+      });
+    }
 
     await page.selectOption('#order', 'scoring');
     const order = await page.locator('.stage-label').allInnerTexts();
     assert.match(order[1], /Change the metric/);
+    assert.equal(await fingerprints.locator('code').count(), 4);
+    assert.notEqual(await fingerprints.locator('code').nth(3).innerText(), evidenceBridge);
     assert.equal(await page.locator('#latest-score').innerText(), '91.67%');
     await page.selectOption('#fixture', 'depot');
     await page.getByRole('button', { name: /change the metric/i }).click();

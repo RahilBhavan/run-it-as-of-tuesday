@@ -657,6 +657,29 @@
             "reused": 0
           }
         ],
+        "bridge": {
+          "kind": "bridge/v1",
+          "original": "sha256:f3bbdef9865c55ac0b604609180f58abce992d0ddf5548a58e7dae4cbe3d8783",
+          "latest": "sha256:c8c118be8bdedcefee8414776000e0558bf7a3a894e0180ffb9d5c85c2ed32e8",
+          "order": "evidence",
+          "steps": [
+            "corrections",
+            "late",
+            "metric",
+            "model"
+          ],
+          "historicalPredictions": [
+            {
+              "id": "SC-09",
+              "ref": "sha256:d442c453de557ce7fc6de569bd0e886746f792081213946c022036b3cdf49a6e"
+            },
+            {
+              "id": "SC-10",
+              "ref": "sha256:75f442e2377b529c44b91f8b2ad1226456b5228901d1674847a890474b3e608d"
+            }
+          ]
+        },
+        "bridgeRef": "sha256:0a9336413daf2c0eb014d6b7258c9256afca7da0b273878edd33a2e78e559c3c",
         "originalTime": "2026-11-10T16:00:00Z",
         "latestTime": "2026-11-13T17:15:00Z",
         "net": {
@@ -1271,6 +1294,20 @@
             "reused": 8
           }
         ],
+        "bridge": {
+          "kind": "bridge/v1",
+          "original": "sha256:f3bbdef9865c55ac0b604609180f58abce992d0ddf5548a58e7dae4cbe3d8783",
+          "latest": "sha256:c8c118be8bdedcefee8414776000e0558bf7a3a894e0180ffb9d5c85c2ed32e8",
+          "order": "scoring",
+          "steps": [
+            "metric",
+            "model",
+            "corrections",
+            "late"
+          ],
+          "historicalPredictions": []
+        },
+        "bridgeRef": "sha256:2e473b6e66f4b73b0bf71e84f2825a43dbc7a385db9f61309c7335c8b1b9c77b",
         "originalTime": "2026-11-10T16:00:00Z",
         "latestTime": "2026-11-13T17:15:00Z",
         "net": {
@@ -1675,6 +1712,25 @@
             "reused": 2
           }
         ],
+        "bridge": {
+          "kind": "bridge/v1",
+          "original": "sha256:6ab558678c1544499b44b6b21d57547e347b20d408f3d226e54da7ff2442d356",
+          "latest": "sha256:e16e083b945310c2d88e480435b3a51e58309f3c7078aac586522e520fc0ca6e",
+          "order": "evidence",
+          "steps": [
+            "corrections",
+            "late",
+            "metric",
+            "model"
+          ],
+          "historicalPredictions": [
+            {
+              "id": "HB-05",
+              "ref": "sha256:a66cdd564053f84278af28e9628d60de1ee87dd6a725cb951887de822cceae37"
+            }
+          ]
+        },
+        "bridgeRef": "sha256:a9367bfeee07f462c3eddf3d72701b39745fc4db5beeba07d9671b6311b2c4b0",
         "originalTime": "2026-11-10T16:00:00Z",
         "latestTime": "2026-11-13T17:15:00Z",
         "net": {
@@ -2050,6 +2106,20 @@
             "reused": 4
           }
         ],
+        "bridge": {
+          "kind": "bridge/v1",
+          "original": "sha256:6ab558678c1544499b44b6b21d57547e347b20d408f3d226e54da7ff2442d356",
+          "latest": "sha256:e16e083b945310c2d88e480435b3a51e58309f3c7078aac586522e520fc0ca6e",
+          "order": "scoring",
+          "steps": [
+            "metric",
+            "model",
+            "corrections",
+            "late"
+          ],
+          "historicalPredictions": []
+        },
+        "bridgeRef": "sha256:a3bdcfa8f1915b167da2c7719dd494f667ccebac046f5b1ec1059ab8aaffc812",
         "originalTime": "2026-11-10T16:00:00Z",
         "latestTime": "2026-11-13T17:15:00Z",
         "net": {
@@ -2423,6 +2493,20 @@
             "reused": 0
           }
         ],
+        "bridge": {
+          "kind": "bridge/v1",
+          "original": "sha256:d4d13c585bc24215205bbc3fb7b36eaf44b5e8a0875f80be4c8c68379d3d3374",
+          "latest": "sha256:2bac2b861c69693762fe179d3b3311a6166282e76a85d4d81531894739958cea",
+          "order": "evidence",
+          "steps": [
+            "corrections",
+            "late",
+            "metric",
+            "model"
+          ],
+          "historicalPredictions": []
+        },
+        "bridgeRef": "sha256:0ac4aa327d8400aa269f59e12daecd5871350238398e318da9ed9e1537c3a798",
         "originalTime": "2026-11-10T16:00:00Z",
         "latestTime": "2026-11-13T17:15:00Z",
         "net": {
@@ -2789,6 +2873,20 @@
             "reused": 4
           }
         ],
+        "bridge": {
+          "kind": "bridge/v1",
+          "original": "sha256:d4d13c585bc24215205bbc3fb7b36eaf44b5e8a0875f80be4c8c68379d3d3374",
+          "latest": "sha256:2bac2b861c69693762fe179d3b3311a6166282e76a85d4d81531894739958cea",
+          "order": "scoring",
+          "steps": [
+            "metric",
+            "model",
+            "corrections",
+            "late"
+          ],
+          "historicalPredictions": []
+        },
+        "bridgeRef": "sha256:457ded9e76fbc970ca944f51795b895352cf2134e23886aa09c424a5bc5813ea",
         "originalTime": "2026-11-10T16:00:00Z",
         "latestTime": "2026-11-13T17:15:00Z",
         "net": {
@@ -3209,6 +3307,20 @@
             "reused": 5
           }
         ],
+        "bridge": {
+          "kind": "bridge/v1",
+          "original": "sha256:946acb3295d01676326d87d7a47977fa09cfafa4026ee2f19750a930249b042d",
+          "latest": "sha256:145a18e74dd7ce7bc504744cdc9d519493d429067c4f9e315258136cda73d6ec",
+          "order": "evidence",
+          "steps": [
+            "corrections",
+            "late",
+            "metric",
+            "model"
+          ],
+          "historicalPredictions": []
+        },
+        "bridgeRef": "sha256:176977b8bb7f94064839397ccce8a15477fd040934c567fc8118d1f3b69b674b",
         "originalTime": "2026-11-10T16:00:00Z",
         "latestTime": "2026-11-13T17:15:00Z",
         "net": {
@@ -3622,6 +3734,20 @@
             "reused": 5
           }
         ],
+        "bridge": {
+          "kind": "bridge/v1",
+          "original": "sha256:946acb3295d01676326d87d7a47977fa09cfafa4026ee2f19750a930249b042d",
+          "latest": "sha256:145a18e74dd7ce7bc504744cdc9d519493d429067c4f9e315258136cda73d6ec",
+          "order": "scoring",
+          "steps": [
+            "metric",
+            "model",
+            "corrections",
+            "late"
+          ],
+          "historicalPredictions": []
+        },
+        "bridgeRef": "sha256:f4730f9a834279354d6f9ca00e36929f9ecd0e104c7c03ba7facdfbaf41df180",
         "originalTime": "2026-11-10T16:00:00Z",
         "latestTime": "2026-11-13T17:15:00Z",
         "net": {
@@ -4042,6 +4168,20 @@
             "reused": 5
           }
         ],
+        "bridge": {
+          "kind": "bridge/v1",
+          "original": "sha256:18a618c00c81e11a88afafad532824926ccde9dd2861b9aa420e95190ac5dfd3",
+          "latest": "sha256:c04bfd54a90d88b7e27114f6971c8d34b8e95a0571194be1d9fb8799f92ad3ab",
+          "order": "evidence",
+          "steps": [
+            "corrections",
+            "late",
+            "metric",
+            "model"
+          ],
+          "historicalPredictions": []
+        },
+        "bridgeRef": "sha256:6780d56cb5fed305d65c249507cdd3f9c290c4346b9588727f50b2a084d92037",
         "originalTime": "2026-11-10T16:00:00Z",
         "latestTime": "2026-11-13T17:15:00Z",
         "net": {
@@ -4455,6 +4595,20 @@
             "reused": 5
           }
         ],
+        "bridge": {
+          "kind": "bridge/v1",
+          "original": "sha256:18a618c00c81e11a88afafad532824926ccde9dd2861b9aa420e95190ac5dfd3",
+          "latest": "sha256:c04bfd54a90d88b7e27114f6971c8d34b8e95a0571194be1d9fb8799f92ad3ab",
+          "order": "scoring",
+          "steps": [
+            "metric",
+            "model",
+            "corrections",
+            "late"
+          ],
+          "historicalPredictions": []
+        },
+        "bridgeRef": "sha256:3539b00294c37397aa3f3b71c60ce939bdfe2a9dd93bd18e0845aa5cd8b5a719",
         "originalTime": "2026-11-10T16:00:00Z",
         "latestTime": "2026-11-13T17:15:00Z",
         "net": {
@@ -4837,6 +4991,29 @@
             "reused": 3
           }
         ],
+        "bridge": {
+          "kind": "bridge/v1",
+          "original": "sha256:64f498cf111832a8cc4b1a8bfe75031cb3f1ad493708be9681f2ebab3b92553f",
+          "latest": "sha256:43ccef475cf55f16b96d6aaba42c42b7dae75bcaf501efa5cb22bc8ebf26f0aa",
+          "order": "evidence",
+          "steps": [
+            "corrections",
+            "late",
+            "metric",
+            "model"
+          ],
+          "historicalPredictions": [
+            {
+              "id": "AV-04",
+              "ref": "sha256:bba2f27984e6992c5fa85f422872e93f8fe78339d2cf2f4cff37d93ca543063c"
+            },
+            {
+              "id": "AV-05",
+              "ref": "sha256:2071b4a906a403afa5348f9f7e25e5c888e2328b22ea1638aa84066141211b2e"
+            }
+          ]
+        },
+        "bridgeRef": "sha256:af866f3af9ca8bb9f986a8b46b83ec3c3614c437a64e3fcc8aff87fa78ef32fe",
         "originalTime": "2026-11-10T16:00:00Z",
         "latestTime": "2026-11-13T17:15:00Z",
         "net": {
@@ -5165,6 +5342,20 @@
             "reused": 3
           }
         ],
+        "bridge": {
+          "kind": "bridge/v1",
+          "original": "sha256:64f498cf111832a8cc4b1a8bfe75031cb3f1ad493708be9681f2ebab3b92553f",
+          "latest": "sha256:43ccef475cf55f16b96d6aaba42c42b7dae75bcaf501efa5cb22bc8ebf26f0aa",
+          "order": "scoring",
+          "steps": [
+            "metric",
+            "model",
+            "corrections",
+            "late"
+          ],
+          "historicalPredictions": []
+        },
+        "bridgeRef": "sha256:cd919b4d604e3da2d4a9c52b2daa8c9c772f3cca43f26ed8ef7d631753b22336",
         "originalTime": "2026-11-10T16:00:00Z",
         "latestTime": "2026-11-13T17:15:00Z",
         "net": {
@@ -5535,6 +5726,20 @@
             "reused": 0
           }
         ],
+        "bridge": {
+          "kind": "bridge/v1",
+          "original": "sha256:a12574c425de9a232d8545c445eef0c2ba221267b3a1046fed4c042e1478e135",
+          "latest": "sha256:90458488cde82cc6e495cd00402b265eacd8591bcfa841162862a0e38e8516b3",
+          "order": "evidence",
+          "steps": [
+            "corrections",
+            "late",
+            "metric",
+            "model"
+          ],
+          "historicalPredictions": []
+        },
+        "bridgeRef": "sha256:122b070e5eda1528f90d4232e9d16e114c3e10d926dd70847a6018bfc4bc9277",
         "originalTime": "2026-11-10T16:00:00Z",
         "latestTime": "2026-11-13T17:15:00Z",
         "net": {
@@ -5898,6 +6103,20 @@
             "reused": 4
           }
         ],
+        "bridge": {
+          "kind": "bridge/v1",
+          "original": "sha256:a12574c425de9a232d8545c445eef0c2ba221267b3a1046fed4c042e1478e135",
+          "latest": "sha256:90458488cde82cc6e495cd00402b265eacd8591bcfa841162862a0e38e8516b3",
+          "order": "scoring",
+          "steps": [
+            "metric",
+            "model",
+            "corrections",
+            "late"
+          ],
+          "historicalPredictions": []
+        },
+        "bridgeRef": "sha256:a002d4a2f95829c6b320a09e2fc04965cc23d016dc2c2b701f789b8e6fedd2ab",
         "originalTime": "2026-11-10T16:00:00Z",
         "latestTime": "2026-11-13T17:15:00Z",
         "net": {

@@ -29,7 +29,7 @@ function benchmark() {
         throw new Error('Incremental and cold replay diverge for ' + fixture.id + ' ' + order);
       }
       return {
-        fixture: fixture.id, order, stages: incremental.states.length,
+        fixture: fixture.id, order, bridgeRef: incremental.bridgeRef, stages: incremental.states.length,
         original: incremental.states[0].score,
         revised: incremental.states.at(-1).score, net: incremental.net,
         reused: incremental.states.reduce((sum, state) => sum + state.reused, 0),

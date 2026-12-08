@@ -5,6 +5,7 @@
     {
       "fixture": "orchard",
       "order": "evidence",
+      "bridgeRef": "sha256:0a9336413daf2c0eb014d6b7258c9256afca7da0b273878edd33a2e78e559c3c",
       "stages": 5,
       "original": {
         "n": 5,
@@ -24,6 +25,7 @@
     {
       "fixture": "orchard",
       "order": "scoring",
+      "bridgeRef": "sha256:2e473b6e66f4b73b0bf71e84f2825a43dbc7a385db9f61309c7335c8b1b9c77b",
       "stages": 5,
       "original": {
         "n": 5,
@@ -43,6 +45,7 @@
     {
       "fixture": "harbor",
       "order": "evidence",
+      "bridgeRef": "sha256:a9367bfeee07f462c3eddf3d72701b39745fc4db5beeba07d9671b6311b2c4b0",
       "stages": 5,
       "original": {
         "n": 3,
@@ -62,6 +65,7 @@
     {
       "fixture": "harbor",
       "order": "scoring",
+      "bridgeRef": "sha256:a3bdcfa8f1915b167da2c7719dd494f667ccebac046f5b1ec1059ab8aaffc812",
       "stages": 5,
       "original": {
         "n": 3,
@@ -81,6 +85,7 @@
     {
       "fixture": "ridge",
       "order": "evidence",
+      "bridgeRef": "sha256:0ac4aa327d8400aa269f59e12daecd5871350238398e318da9ed9e1537c3a798",
       "stages": 5,
       "original": {
         "n": 1,
@@ -100,6 +105,7 @@
     {
       "fixture": "ridge",
       "order": "scoring",
+      "bridgeRef": "sha256:457ded9e76fbc970ca944f51795b895352cf2134e23886aa09c424a5bc5813ea",
       "stages": 5,
       "original": {
         "n": 1,
@@ -119,6 +125,7 @@
     {
       "fixture": "mall",
       "order": "evidence",
+      "bridgeRef": "sha256:176977b8bb7f94064839397ccce8a15477fd040934c567fc8118d1f3b69b674b",
       "stages": 5,
       "original": {
         "n": 3,
@@ -138,6 +145,7 @@
     {
       "fixture": "mall",
       "order": "scoring",
+      "bridgeRef": "sha256:f4730f9a834279354d6f9ca00e36929f9ecd0e104c7c03ba7facdfbaf41df180",
       "stages": 5,
       "original": {
         "n": 3,
@@ -157,6 +165,7 @@
     {
       "fixture": "depot",
       "order": "evidence",
+      "bridgeRef": "sha256:6780d56cb5fed305d65c249507cdd3f9c290c4346b9588727f50b2a084d92037",
       "stages": 5,
       "original": {
         "n": 4,
@@ -176,6 +185,7 @@
     {
       "fixture": "depot",
       "order": "scoring",
+      "bridgeRef": "sha256:3539b00294c37397aa3f3b71c60ce939bdfe2a9dd93bd18e0845aa5cd8b5a719",
       "stages": 5,
       "original": {
         "n": 4,
@@ -195,6 +205,7 @@
     {
       "fixture": "avenue",
       "order": "evidence",
+      "bridgeRef": "sha256:af866f3af9ca8bb9f986a8b46b83ec3c3614c437a64e3fcc8aff87fa78ef32fe",
       "stages": 5,
       "original": {
         "n": 1,
@@ -214,6 +225,7 @@
     {
       "fixture": "avenue",
       "order": "scoring",
+      "bridgeRef": "sha256:cd919b4d604e3da2d4a9c52b2daa8c9c772f3cca43f26ed8ef7d631753b22336",
       "stages": 5,
       "original": {
         "n": 1,
@@ -233,6 +245,7 @@
     {
       "fixture": "station",
       "order": "evidence",
+      "bridgeRef": "sha256:122b070e5eda1528f90d4232e9d16e114c3e10d926dd70847a6018bfc4bc9277",
       "stages": 5,
       "original": {
         "n": 1,
@@ -252,6 +265,7 @@
     {
       "fixture": "station",
       "order": "scoring",
+      "bridgeRef": "sha256:a002d4a2f95829c6b320a09e2fc04965cc23d016dc2c2b701f789b8e6fedd2ab",
       "stages": 5,
       "original": {
         "n": 1,

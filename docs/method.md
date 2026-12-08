@@ -2,7 +2,7 @@
 
 ## Replay from pinned objects
 
-A `run/v1` manifest points to a versioned metric and names its exact scenario membership. Each scenario pins one `label/v1` object and one `prediction/v1` object. JSON object keys are sorted before SHA-256 hashing. Array order is retained. Values must hold their expected types and record identifiers before they can be scored. The historical replay only resolves references reachable from its manifest.
+A `run/v1` manifest points to a versioned metric and names its exact scenario membership. Each scenario pins one `label/v1` object and one `prediction/v1` object. JSON object keys are sorted before SHA-256 hashing. Array order is retained. Values must hold their expected types and record identifiers before they can be scored. The historical replay only resolves references reachable from its manifest. The date inside the manifest is a declared part of the fixture and its hash. No immutable availability log or per-object ingestion timestamp is checked.
 
 The original metric is accuracy at a 50% threshold. The revised metric is balanced accuracy. It averages recall for interventions and recall for no-intervention cases. The Depot case also changes the threshold to 60%. A probability equal to the threshold counts as an intervention. Balanced accuracy is undefined for a single-class set, so replay fails with an error.
 
@@ -11,6 +11,8 @@ The original metric is accuracy at a 50% threshold. The revised metric is balanc
 Evidence first applies **label corrections → late membership → scoring definition → model predictions**. A late record uses its pinned old-model score at admission. Scoring first applies **scoring definition → model predictions → label corrections → late membership**. In that order late records enter after the model change, so they use their revised scores.
 
 Take the difference between successive states. These margins telescope to the total change. Order matters because effects depend on the record mix, scoring definition, and model already in force. The endpoint alone is also available from the revised manifest. After comparing, the engine checks that the synthesized endpoint has the same score and per-record details as that independent replay.
+
+A separate `bridge/v1` object pins both endpoint references, the named order, its ordered steps, and the scenario IDs and hashes of historical-model predictions actually used. The canonical SHA-256 of that object identifies the attribution inputs. Late-clip predictions used only in evidence-first replay live outside the endpoint manifests. Substituting one can change the intermediate bridge while leaving both endpoints and their metric references intact. The test suite exercises that case. Scoring-first replay does not use those predictions and therefore leaves them out of its bridge record.
 
 | Orchard stage | Evidence first | Scoring first |
 | --- | ---: | ---: |
@@ -44,4 +46,4 @@ node src/cli.mjs compare orchard evidence
 node src/cli.mjs object orchard <sha256-reference>
 ```
 
-The first command prints the original timestamp, the metric object reference, exact fractions, confusion counts, and scenario objects by hash. The browser shows both runs' references and the active scoring definition under **Run and metric fingerprints**.
+The first command prints the original run’s declared timestamp, metric reference, exact fractions, confusion counts, and scenario objects by hash. The comparison exports its bridge object and fingerprint. The browser shows the endpoint references, active metric, bridge fingerprint, and any used historical-model prediction references under **Replay inputs and fingerprints**.

@@ -98,7 +98,9 @@ function chooseStep(index) {
   const lines = get('fingerprints');
   lines.replaceChildren(
     ...version('Published run', active.original), ...version('Revised run', active.latest),
-    ...version('This step’s metric', state.metricRef),
+    ...version('This step’s metric', state.metricRef), ...version('Replay bridge v1', active.bridgeRef),
+    ...active.bridge.historicalPredictions.flatMap(({ id, ref }) =>
+      version('Historical-model prediction · ' + id, ref)),
   );
   updateRows();
 }

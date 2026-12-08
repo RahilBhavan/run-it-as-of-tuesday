@@ -101,6 +101,7 @@ export function compare(fixture, orderName = 'evidence', incremental = true) {
   let metric = before.metric;
   let activeMetricRef = before.manifest.metric;
   const states = [];
+  const historicalPredictions = [];
   const capture = (key, label, touched = []) => {
     const result = scoreRows(store, rows, metric, incremental ? cache : new Map());
     const previous = states.at(-1);
@@ -121,10 +122,13 @@ export function compare(fixture, orderName = 'evidence', incremental = true) {
         const current = rows.get(id);
         let next;
         if (key === 'late' && !current) {
-          if (orderName === 'evidence' && !Object.hasOwn(backfill, id)) {
-            throw new Error('Missing historical-model prediction for ' + id);
+          next = target;
+          if (orderName === 'evidence') {
+            if (!Object.hasOwn(backfill, id)) throw new Error('Missing historical-model prediction for ' + id);
+            const ref = backfill[id];
+            historicalPredictions.push({ id, ref });
+            next = { ...target, prediction: ref };
           }
-          next = { ...target, prediction: orderName === 'evidence' ? backfill[id] : target.prediction };
         }
         if (key === 'corrections' && current && current.label !== target.label) {
           next = { ...current, label: target.label };
@@ -146,8 +150,16 @@ export function compare(fixture, orderName = 'evidence', incremental = true) {
       fingerprint(final.score) !== fingerprint(expected.score)) {
     throw new Error('Bridge failed to reproduce the revised run');
   }
+  const bridge = {
+    kind: 'bridge/v1',
+    original,
+    latest,
+    order: orderName,
+    steps: [...ORDERS[orderName]],
+    historicalPredictions,
+  };
   return {
-    order: orderName, original, latest, states,
+    order: orderName, original, latest, states, bridge, bridgeRef: fingerprint(bridge),
     originalTime: before.manifest.time, latestTime: after.manifest.time,
     net: subtract(final.score, states[0].score),
   };

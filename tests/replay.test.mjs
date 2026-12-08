@@ -88,6 +88,28 @@ test('evidence-first admits late clips with pinned old predictions', () => {
   assert.doesNotThrow(() => compare({ ...orchard, backfill: {} }, 'scoring'));
 });
 
+test('a substituted backfill changes bridge provenance without changing either endpoint', () => {
+  const original = compare(orchard);
+  const store = { ...orchard.store };
+  const late = 'SC-09';
+  const ref = put(store, { kind: 'prediction/v1', id: late, score: 60 });
+  const modified = { ...orchard, store, backfill: { ...orchard.backfill, [late]: ref } };
+  const replacement = compare(modified);
+  assert.equal(replacement.original, original.original);
+  assert.equal(replacement.latest, original.latest);
+  assert.deepEqual(replacement.states[0], original.states[0]);
+  assert.deepEqual(replacement.states.at(-1).score, original.states.at(-1).score);
+  assert.deepEqual(replacement.states.at(-1).details, original.states.at(-1).details);
+  assert.notDeepEqual(replacement.states.find(state => state.key === 'late').score,
+    original.states.find(state => state.key === 'late').score);
+  assert.notEqual(replacement.bridgeRef, original.bridgeRef);
+  assert.equal(replacement.bridgeRef, fingerprint(replacement.bridge));
+  assert.equal(replacement.bridge.kind, 'bridge/v1');
+  assert.equal(replacement.bridge.historicalPredictions.find(item => item.id === late).ref, ref);
+  assert.equal(compare(modified, 'scoring').bridgeRef, compare(orchard, 'scoring').bridgeRef);
+  assert.deepEqual(compare(modified, 'scoring').bridge.historicalPredictions, []);
+});
+
 test('the Orchard score bridges match hand-worked fractions', () => {
   const evidence = compare(orchard);
   assert.deepEqual(evidence.states.map(row => row.score), [
@@ -145,6 +167,8 @@ test('CLI reproduces frozen artifacts byte for byte and exposes provenance', () 
   const result = JSON.parse(cli('replay', 'orchard', 'original'));
   assert.deepEqual(result.score, { n: 5, d: 8 });
   assert.equal(JSON.parse(cli('object', 'orchard', result.metricRef)).rule, 'accuracy/v1');
+  const report = JSON.parse(cli('compare', 'orchard', 'evidence'));
+  assert.equal(report.bridgeRef, fingerprint(report.bridge));
   assert.match(cli('check'), /byte for byte/);
   const bad = spawnSync(process.execPath, ['src/cli.mjs', 'compare', 'orchard', 'random'], { encoding: 'utf8' });
   assert.equal(bad.status, 1);
